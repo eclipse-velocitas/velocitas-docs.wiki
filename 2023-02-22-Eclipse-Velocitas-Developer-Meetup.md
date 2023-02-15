@@ -1,0 +1,19 @@
+# Eclipse Velocitas Developer Meetup
+
+**Date:** 2023/02/22
+
+**Time:** 13:00 CET
+
+**Link: **
+
+## Attendees
+* ...
+
+## Agenda
+1. General: Introduction of new participants, 10 mins
+1. General: Are there other agenda points?, 2 mins
+1. Feature Requests / Feedback / Bug Reports, 30 mins
+1. ...
+
+## Meeting Minutes
+* ...
