@@ -1,1 +1,4 @@
-Welcome to the velocitas-docs wiki!
+Welcome to the Eclipse Velocitas wiki!
+
+* Developer Meetup(s)
+* Conferences & Talks
