@@ -4,7 +4,7 @@
 
 **Time:** 13:00 CET
 
-**Link: **
+**Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
 * ...
