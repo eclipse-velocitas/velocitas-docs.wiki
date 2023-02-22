@@ -7,7 +7,23 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
-* ...
+* Gabriela Kreyßing (ETAS)
+* Holger Modler (ETAS)
+* Marko Gloginja (ETAS)
+* Björn Hornburg (ETAS)
+* Kai Hudalla (Bosch)
+* Erik Jaegervall (Bosch)
+* Sven Jeroschewski (Bosch IO)
+* Johannes Kristan 
+* Dennis Meister (ETAS)
+* Mladen Milutinovic (ETAS)
+* Lukas Mittag (ETAS)
+* Markus Petke (ETAS)
+* Serhii Korchynski (ETAS)
+* Sanya Tripathi
+* Madhushree B A
+* Swetha
+* Srinivas C
 
 ## Agenda
 1. General: Introduction of new participants, 10 mins
