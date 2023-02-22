@@ -12,8 +12,10 @@
 ## Agenda
 1. General: Introduction of new participants, 10 mins
 1. General: Are there other agenda points?, 2 mins
-1. Feature Requests / Feedback / Bug Reports, 30 mins
-1. Lifecycle Management: https://github.com/eclipse-velocitas/velocitas-docs/pull/76 & https://github.com/eclipse-velocitas/cli/blob/main/README.md
+1. General Demo of Velocitas, 10-15 mins
+1. Lifecycle Management: https://github.com/eclipse-velocitas/velocitas-docs/pull/76 & https://github.com/eclipse-velocitas/cli/blob/main/README.md, 5-10 mins
+1. Communication channels https://websites.eclipseprojects.io/velocitas/community/, 5 mins
+1. Q&A: Feature Requests / Feedback / Bug Reports, 30 mins
 
 ## Meeting Minutes
 * ...
