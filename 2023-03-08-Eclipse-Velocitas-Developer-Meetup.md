@@ -15,6 +15,7 @@
 1. What's new?
    * App Manifest changes. Background information. What's the problem we are solving.
    * Model life cycle management - now available. (Demo on request.)
+1. Replacement of Docker-Desktop on Mac (on request).
 1. Deeper discussion about architecture ideas.
 1. Q&A: Feature Requests / Feedback / Bug Reports, 30 mins
 
