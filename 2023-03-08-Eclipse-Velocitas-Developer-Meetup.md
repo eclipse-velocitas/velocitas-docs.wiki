@@ -7,13 +7,15 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
-* 
+
 
 ## Agenda
 1. General: Introduction of new participants, 10 mins
 1. General: Are there other agenda points?, 2 mins
-1. Communication channels, 5 mins
-   - https://websites.eclipseprojects.io/velocitas/community/
+1. What's new?
+   * App Manifest changes. Background information. What is the problem what we are solving.
+   * Model life cycle management - now available. (Demo on request.)
+1. Deeper discussion about architecture ideas.
 1. Q&A: Feature Requests / Feedback / Bug Reports, 30 mins
 
 ## Meeting Minutes
