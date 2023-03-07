@@ -13,7 +13,7 @@
 1. General: Introduction of new participants, 10 mins
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
-   * App Manifest changes. Background information. What is the problem what we are solving.
+   * App Manifest changes. Background information. What's the problem we are solving.
    * Model life cycle management - now available. (Demo on request.)
 1. Deeper discussion about architecture ideas.
 1. Q&A: Feature Requests / Feedback / Bug Reports, 30 mins
