@@ -7,7 +7,24 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
-Swetha (BGSW), Mladen Milutinovic (eTAS), Holger (eTAS), Lincoln Bacchus (42WOB), Björn (eTAS), Andy (BEG), Dennis (eTAS), Abir (42WOB), Ebrahim (eTAS), Dominic (eTAS), Sebastian (eTAS), Marko Gloginja (eTAS), Eike (42WOB), Arvind (BGSW), komal yerra (eTAS), Mathias Danzeisen (eTAS),
+* Swetha (BGSW)
+* Mladen Milutinovic (eTAS)
+* Holger (eTAS) 
+* Lincoln Bacchus (42WOB)
+* Björn (eTAS)
+* Dennis (eTAS)
+* Abir (42WOB)
+* Ebrahim (eTAS)
+* Dominic (eTAS)
+* Sebastian (eTAS)
+* Marko Gloginja (eTAS)
+* Eike (42WOB)
+* Arvind (BGSW)
+* Komal Yerra (eTAS)
+* Mathias Danzeisen (eTAS)
+* John
+* Madhusree
+* Andy (BEG)
 
 ## Agenda / Meeting Minutes
 1. General: Introduction of new participants, 10 mins
