@@ -31,19 +31,19 @@
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
    * Velocitas App Manifest changes. Background information. What's the problem we are solving.
-   ** The AppManifest is the only source of truth in the vehicle app template for:
-   *** Local development environments and configs
-   *** deployment specs generation
-   *** Velocitas CI/CD workflow
-   *** OCI Image creation
-   ** Velocitas AppManifest will be published step-by-step during implementation
-   ** Velocitas planning will be also done in public in the future
+     * The AppManifest is the only source of truth in the vehicle app template for:
+     * Local development environments and configs
+     * deployment specs generation
+     * Velocitas CI/CD workflow
+     * OCI Image creation
+   * Velocitas AppManifest will be published step-by-step during implementation
+   * Velocitas planning will be also done in public in the future
    * Model life cycle management - now available. (Demo on request.)
-   ** see here: https://github.com/eclipse-velocitas/vehicle-app-python-template/blob/main/app/AppManifest.json
-   *** -> "src": "https://github.com/COVESA/vehicle_signal_specification/releases/download/v3.0/vss_rel_3.0.json"
+     * see here: https://github.com/eclipse-velocitas/vehicle-app-python-template/blob/main/app/AppManifest.json
+       * -> "src": "https://github.com/COVESA/vehicle_signal_specification/releases/download/v3.0/vss_rel_3.0.json"
 1. Replacement of Docker-Desktop on Mac (on request).
    * Alternative solution is requested from other companies -> colima works for MacOS , podman (RedHat) for Windows environment, https://rancherdesktop.io/ could be a further alternative, uses colima and works on MacOS and also on the other OS
-   ** If requested, a demo could be done in the next developers meetup
+     * If requested, a demo could be done in the next developers meetup
 1. Deeper discussion about architecture ideas.
    * Request on more information on Velocitas architecture or some issues, please raise and let us know
    * If you want to know more about e.g. Life Cycle Management, raise the question, so that the topic can be prepared for the next meeting
