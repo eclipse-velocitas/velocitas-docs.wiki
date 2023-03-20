@@ -14,12 +14,17 @@
 ## Agenda / Meeting Minutes
 1. General: Introduction of new participants, 10 mins
 1. General: Are there other agenda points?, 2 mins
-1. Updates on old business
-   1. Replacement of Docker-Desktop on Mac (on request).
-      * Updates?
-      * If requested, a demo could be done in the next developers meetup
-   1. Deeper discussion about architecture ideas.
-      * If you want to know more about e.g. Life Cycle Management, raise the question, so that the topic can be prepared for the next meeting
 1. What's new?
-   * tbd
+   1. Replacement of Docker-Desktop on Mac.
+      * Further Info will be found [Here](https://websites.eclipseprojects.io/velocitas/docs/tutorials/quickstart/container_runtime/).
+   1. Integrate custom VSS model into your Vehicle App
+   1. Architecture discussion and new ideas.
+      * CLI Improvements:
+         * New: Implement a new CLI command to generate a Vehicle app from the command line ([Link](https://github.com/eclipse-velocitas/cli/issues/65))
+         * any other Ideas ? 
+1. What's next?
+   * preparation of the AppManifest refactoring 
 1. Q&A: Feature Requests / Feedback / Bug Reports, 30 mins
+
+Please feel free to share your ideas or concerns via our online chat [HERE](https://gitter.im/eclipse-velocitas/).
+You could also find our Velocitas Documentation [HERE](https://websites.eclipseprojects.io/velocitas/).
