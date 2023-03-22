@@ -11,11 +11,12 @@
 ## Agenda / Meeting Minutes
 1. General: Introduction of new participants, 10 mins
 1. General: Are there other agenda points?, 2 mins
-1. Velocitas CLI Demo
+1. Demos:
+   * Velocitas CLI Demo
 1. What's new?
-  * ..
+   * ..
 1. What's next?
-  * ..
+   * ..
 1. Q&A: Feature Requests / Feedback / Bug Reports, 30 mins
 
 
