@@ -7,9 +7,22 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
-* 
-*
-*
+* Dominic
+* Ebrahim
+* Holger
+* Mladen
+* Arvind
+* Marko Gloginja
+* Lukas Mittag
+* Serhii
+* Dennis Meister
+* Markus
+* Vasil
+* Swetha
+* Björn
+* Gabriela Kreyßing
+* Karthikeyani Shanmuga Sundaram
+* Andy
 
 ## Agenda / Meeting Minutes
 1. General: Introduction of new participants, 10 mins
