@@ -38,6 +38,8 @@
             * adding a "create" command 
                * What requirements do you have? 
                * Share your opinion about the command directly in the issue
+               * https://github.com/eclipse-velocitas/cli/blob/main/README.md
+               * https://websites.eclipseprojects.io/velocitas/docs/concepts/lifecycle_management/
          * any other Ideas ? 
    1. [digital.auto playground](https://digitalauto.netlify.app)
       * And here some documentation for starting with the prototype: https://websites.eclipseprojects.io/velocitas/docs/tutorials/prototyping/
