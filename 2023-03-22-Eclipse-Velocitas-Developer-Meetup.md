@@ -35,12 +35,16 @@
    1. Architecture discussion and new ideas.
       * CLI Improvements:
          * New: Implement a new CLI command to generate a Vehicle app from the command line ([Link](https://github.com/eclipse-velocitas/cli/issues/65))
+            * adding a "create" command 
+               * What requirements do you have? 
+               * Share your opinion about the command directly in the issue
          * any other Ideas ? 
    1. [digital.auto playground](https://digitalauto.netlify.app)
       * And here some documentation for starting with the prototype: https://websites.eclipseprojects.io/velocitas/docs/tutorials/prototyping/
 1. What's next?
    * preparation of the AppManifest refactoring 
 1. Q&A: Feature Requests / Feedback / Bug Reports, 30 mins
+   * see also "CLI improvement"
 
 Please feel free to share your ideas or concerns via our online chat [HERE](https://gitter.im/eclipse-velocitas/).
 You could also find our Velocitas Documentation [HERE](https://websites.eclipseprojects.io/velocitas/).
