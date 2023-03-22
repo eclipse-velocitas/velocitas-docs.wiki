@@ -7,9 +7,12 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
+*
+*
+*
 
 ## Agenda / Meeting Minutes
-1. General: Introduction of new participants, 10 mins
+1. General: Introduction to the meeting, agenda ..., 5 mins
 1. General: Are there other agenda points?, 2 mins
 1. Demos:
    * Velocitas CLI Demo
