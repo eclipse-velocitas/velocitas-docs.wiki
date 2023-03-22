@@ -22,6 +22,7 @@
 * Björn
 * Gabriela Kreyßing
 * Karthikeyani Shanmuga Sundaram
+* Sven Jeroschewski
 * Andy
 
 ## Agenda / Meeting Minutes
@@ -35,6 +36,8 @@
       * CLI Improvements:
          * New: Implement a new CLI command to generate a Vehicle app from the command line ([Link](https://github.com/eclipse-velocitas/cli/issues/65))
          * any other Ideas ? 
+   1. [digital.auto playground](https://digitalauto.netlify.app)
+      * And here some documentation for starting with the prototype: https://websites.eclipseprojects.io/velocitas/docs/tutorials/prototyping/
 1. What's next?
    * preparation of the AppManifest refactoring 
 1. Q&A: Feature Requests / Feedback / Bug Reports, 30 mins
