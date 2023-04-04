@@ -14,13 +14,14 @@
 ## Agenda / Meeting Minutes
 1. General: Introduction to the meeting, agenda ..., 5 mins
 1. General: Are there other agenda points?, 2 mins
-1. Demos:
-   * Velocitas CLI Demo
 1. What's new?
-   * ..
-1. What's next?
-   * ..
-1. Q&A: Feature Requests / Feedback / Bug Reports, 30 mins
+   * Eclipse Community Day in Lisbon, 5 mins
+   * AppManifest concept, 15 mins
+   * Eclipse Release concept, 10 mins
+1. What's next? 2 mins
+   * AppManifest adaptations
+   * first official Eclipse Release
+1. Q&A: Feature Requests / Feedback / Bug Reports, 25 mins
 
 
 Please feel free to share your ideas or concerns via our online chat [HERE](https://gitter.im/eclipse-velocitas/).
