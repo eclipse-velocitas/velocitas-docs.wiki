@@ -45,7 +45,12 @@
       * Remark Andy: Can we have the shown information available in the public?
       * overview on the current AppManifest workflow
    * Eclipse Release concept, 10 mins
-      * 
+      * Challenges to solve
+         * currently 21 repos
+         * version and update strategy created and explained
+         * see also https://github.com/eclipse-velocitas/velocitas-docs/issues/88
+         * How will customer consume?
+         * What will be released? (license check ...)
 1. What's next? 2 mins
    * AppManifest adaptations
    * first official Eclipse Release
