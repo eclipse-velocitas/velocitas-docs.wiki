@@ -36,7 +36,7 @@
       * Gitter: onboarding via GitHub handle
       * EF Chat Service: onboarding via Eclipse Account
    * Matrix protocol: interchangeable with other clients who uses matrix protocol should be possible
-   * Common understanding: one channel/room for Velocitas -> Andy
+   * Common understanding: one channel/room for Velocitas -> Andy -> done -> https://chat.eclipse.org/#/room/#velocitas:matrix.eclipse.org
 1. Q&A: Feature Requests / Feedback / Bug Reports, 25 mins
    * Discuss mentioned feature request about "How to handle and abstract vendor/flavour specific aspects of apps" (raised by Arvind)
       * GitHub Actions has a folder for different workflows
