@@ -15,7 +15,7 @@
 1. General: Introduction to the meeting, agenda ..., 5 mins
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
-   * Eclipse's new chat service (https://chat.eclipse.org/) for Velocitas
+   * Eclipse's new chat service for Velocitas: https://chat.eclipse.org/#/room/#velocitas:matrix.eclipse.org
 1. What's next? 2 mins
    * 
 1. Q&A: Feature Requests / Feedback / Bug Reports, 25 mins
