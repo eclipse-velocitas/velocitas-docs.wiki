@@ -16,6 +16,9 @@
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
    * Eclipse's new chat service for Velocitas: https://chat.eclipse.org/#/room/#velocitas:matrix.eclipse.org
+   * Relocation of Velocitas docu website from https://websites.eclipseprojects.io/velocitas/ -> www.eclipse.dev/velocitas planned from EF side
+      * timeline not available right now
+      * re-direct will also be implemented
 1. What's next? 2 mins
    * 
 1. Q&A: Feature Requests / Feedback / Bug Reports, 25 mins
