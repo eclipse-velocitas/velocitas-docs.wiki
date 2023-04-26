@@ -17,8 +17,9 @@
 1. What's new?
    * Eclipse's new chat service for Velocitas: https://chat.eclipse.org/#/room/#velocitas:matrix.eclipse.org
    * Relocation of Velocitas docu website from https://websites.eclipseprojects.io/velocitas/ -> www.eclipse.dev/velocitas planned from EF side
-      * timeline not available right now
-      * re-direct will also be implemented
+      * As of now, relocation will be done on May 22nd. Are there any complaints?
+      * Permanent re-direct will also be implemented
+      * Hint from the webmaster: "depending on how your site is built you may need to adjust the build process to use a new 'root url' to correct any generated links."
 1. What's next? 2 mins
    * 
 1. Q&A: Feature Requests / Feedback / Bug Reports, 25 mins
