@@ -20,8 +20,12 @@
       * As of now, relocation will be done on May 22nd. Are there any complaints?
       * Permanent re-direct will also be implemented
       * Hint from the webmaster: "depending on how your site is built you may need to adjust the build process to use a new 'root url' to correct any generated links."
+      * Release 0.1.0 in progress
+      * AppManifest refactoring status
 1. What's next? 2 mins
-   * 
+   * Vehicle service mock (brainstorming session)
+      * Collection of community feedback & wishes
+   * Call for action: Volunteer projects for feedback discussion
 1. Q&A: Feature Requests / Feedback / Bug Reports, 25 mins
    * 
 
