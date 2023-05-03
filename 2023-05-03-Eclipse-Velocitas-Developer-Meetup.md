@@ -21,7 +21,7 @@
 * Sven shared some insights of activities at Covesa
 * Development Setup is difficult without Google -> could Velocitas support?
   * Velocitas needs more input to see if Support is possible -> SPIKE might help
-
+* AppStore is another topic for Vehicle App distribution
 
 ## Agenda / Meeting Minutes
 1. General: Introduction to the meeting, agenda ..., 5 mins
