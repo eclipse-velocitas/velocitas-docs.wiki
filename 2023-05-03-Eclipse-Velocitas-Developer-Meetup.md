@@ -7,9 +7,21 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
-* 
-* 
-* 
+* Markus
+* Dominic
+* Sven
+* Björn
+* Dennis
+* Johannes Kristan
+* Mladen
+* Serhii
+* Swetha
+
+## Covesa AOSP activities
+* Sven shared some insights of activities at Covesa
+* Development Setup is difficult without Google -> could Velocitas support?
+  * Velocitas needs more input to see if Support is possible -> SPIKE might help
+
 
 ## Agenda / Meeting Minutes
 1. General: Introduction to the meeting, agenda ..., 5 mins
