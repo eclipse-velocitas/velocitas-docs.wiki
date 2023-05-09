@@ -17,7 +17,7 @@
    * Presentation of preliminary mock service concept
    * Kanto CM support 
 1. Q&A: Feature Requests / Feedback / Bug Reports, 25 mins
-   * 
+   * None
 
 Please feel free to share your ideas or concerns via our online chat [HERE](https://gitter.im/eclipse-velocitas/).
 You could also find our Velocitas Documentation [HERE](https://websites.eclipseprojects.io/velocitas/).
