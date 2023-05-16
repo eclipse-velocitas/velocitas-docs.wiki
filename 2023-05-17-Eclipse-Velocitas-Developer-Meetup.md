@@ -14,7 +14,7 @@
 1. What's new?
    * Presentation of AppManifest changes
 1. What's next? 2 mins
-   * Presentation of preliminary mock service concept
+   * Presentation of preliminary [vehicle mock concept](https://github.com/eclipse-velocitas/velocitas-docs/wiki/Vehicle-Mock-Concept)
    * Kanto CM support 
 1. Q&A: Feature Requests / Feedback / Bug Reports, 25 mins
    * None
