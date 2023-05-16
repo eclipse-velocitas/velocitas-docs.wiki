@@ -13,6 +13,7 @@
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
    * Presentation of AppManifest changes
+   * Release review 0.1.0 successful
 1. What's next? 2 mins
    * Presentation of preliminary [vehicle mock concept](https://github.com/eclipse-velocitas/velocitas-docs/wiki/Vehicle-Mock-Concept)
    * Kanto CM support 
