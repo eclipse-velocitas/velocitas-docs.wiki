@@ -3,12 +3,14 @@
 <!-- toc -->
 
 ## Introduction
-As VApp developer I want to have a simulation environment where all VSS data points are available and in which actuators will respond when they are requested to change their value.
+As VApp developer I want to have a mock environment where all VSS data points are available and in which actuators will respond when they are requested to change their value.
 
 **Ideally, I should not care about data point availability during development time.**
 
 ## Scope
-The scope of the Vehicle Mock is a CLI application without a GUI.
+The scope of the Vehicle Mock is a CLI application without a GUI and without phyiscal simulation. It shall be usable to 
+* configure the mock with expected actuator and sensor behavior to develop an application against
+* configure the mock with actions and reactions to use for integration tests
 
 ## Functional requirements
 
@@ -38,6 +40,7 @@ The scope of the Vehicle Mock is a CLI application without a GUI.
        2. reset after play, play again
        3. ping-pong (reverse play)
 11. Values in behavior conditions and target values shall support liteals to indicate the use of dynamic values: `$requested_value` for the requested value of an `actuator_target` event, `$Vehicle.Speed` for dynamic evaluation of the Vehicle's current speed. All VSS sensors and actuators shall be supported in the evaluation of dynamic values.
+12. It shall be possible to re-load the configuration file at runtime
 
 ## Non-funtional requirements
 
@@ -56,7 +59,7 @@ flowchart LR
     VehicleMock-. 3. subscribe mocked datapoints .->DataBroker
     VehicleMock-. 1. read .->ConfigFile
     VehicleMock-. 5. feed datapoint value .->DataBroker
-    VehicleMock-. 6. .-> VehicleMock
+    VehicleMock-. 6. execute behaviors .-> VehicleMock
 ```
 
 ### External Configuration
