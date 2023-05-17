@@ -23,7 +23,7 @@ The scope of the Vehicle Mock is a CLI application without a GUI.
    2. an event is received from *Kuksa Data Broker*
 8. Vehicle Mock shall be able to respond to `actuator_target` requests for all mocked data points.
    1. `actuator_target` requests shall either be fed back immediately or, if a predefined behavior for the actuator is available, that behavior shall be executed instead.
-9. Behaviors shall be able to do the following for 1 to many data points:
+9.  Behaviors shall be able to do the following for 1 to many data points:
    1. set
       1. a value
       2. continuously set a value from pre-defined list
@@ -37,7 +37,7 @@ The scope of the Vehicle Mock is a CLI application without a GUI.
        1. non-looping
        2. reset after play, play again
        3. ping-pong (reverse play)
-   1. 
+11. Values in behavior conditions and target values shall support liteals to indicate the use of dynamic values: `$requested_value` for the requested value of an `actuator_target` event, `$Vehicle.Speed` for dynamic evaluation of the Vehicle's current speed. All VSS sensors and actuators shall be supported in the evaluation of dynamic values.
 
 ## Non-funtional requirements
 
@@ -56,6 +56,7 @@ flowchart LR
     VehicleMock-. 3. subscribe mocked datapoints .->DataBroker
     VehicleMock-. 1. read .->ConfigFile
     VehicleMock-. 5. feed datapoint value .->DataBroker
+    VehicleMock-. 6. .-> VehicleMock
 ```
 
 ### External Configuration
@@ -69,8 +70,12 @@ For a human readable configuration whe choose YAML. JSON has too many braces and
 Suggested approach: Making the datapoint configuration read as prose text but still keeping all formalities of the markup.
 
 #### Example 1
-`I want to mock the datapoint at path Vehicle.Speed to always return 80`
+Prose:
+```
+I want to mock the datapoint at path Vehicle.Speed to always return 80
+```
 
+Markup:
 ```yaml
 mock_datapoints:
     - at_path: Vehicle.Speed
@@ -78,8 +83,12 @@ mock_datapoints:
 ```
 
 #### Example 2
-`I want to mock the datapoint at path Vehicle.Cabin.Seat.Row1.Pos1.Position to animate between the current value and the requested actuator_target when an actuator target event is received` 
+Prose:
+```
+I want to mock the datapoint at path Vehicle.Cabin.Seat.Row1.Pos1.Position to animate between the current value and the requested actuator_target when an actuator target event is received
+```
 
+Markup:
 ```yaml
 mock_datapoints:
     - at_path: Vehicle.Cabin.Seat.Row1.Pos1.Position
@@ -92,8 +101,12 @@ mock_datapoints:
 ```
 
 #### Example 3
-`I want to mock the datapoint at path Vehicle.Body.Windshield.Front.Wiping.System.IsWiping to set it to true in case Vehicle.Body.Windshield.Front.Wiping.System.Mode is set to WIPE and Vehicle.Body.Windshield.Front.Wiping.System.ActualPosition does not equal Vehicle.Body.Windshield.Front.Wiping.System.TargetPosition.`
+Prose:
+```
+I want to mock the datapoint at path Vehicle.Body.Windshield.Front.Wiping.System.IsWiping to set it to true in case Vehicle.Body.Windshield.Front.Wiping.System.Mode is set to WIPE and Vehicle.Body.Windshield.Front.Wiping.System.ActualPosition does not equal Vehicle.Body.Windshield.Front.Wiping.System.TargetPosition.
+```
 
+Markup:
 ```yaml
 mock_datapoints:
     - at_path: Vehicle.Body.Windshield.Front.Wiping.System.IsWiping
@@ -131,19 +144,30 @@ classDiagram
     }
 
     class Behavior {
-
+        A single behavior which consists of a 
+        single condition and multiple actions
+        + tick() 
     }
 
     class Action {
-
+        An executable action once a
+        condition evaluates to true.
+        + execute()
     }
 
     class Condition {
+        Base class for conditions.
+        + evaluate(): bool
+    }
 
+    class BehaviorManager {
+        Manages all loaded behaviors.
+        + tick()
     }
 
     BaseService <|-- MockService
-    MockService "1" o-- "1..*" Behavior
+    MockService *-- BehaviorManager
+    BehaviorManager "1" *-- "1..n" Behavior
     Behavior *-- Condition
-    Behavior *-- Action
+    Behavior *-- "1..n" Action
 ```
