@@ -16,7 +16,9 @@
 1. General: Introduction to the meeting, agenda ..., 5 mins
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
-   * ..
+   * Eclipse Velocitas Documentation Website 
+      * is also available with following link: https://eclipse.dev/velocitas/
+      * "old" site is redirected to new web link
    * ..
 1. What's next? 2 mins
    * ..
