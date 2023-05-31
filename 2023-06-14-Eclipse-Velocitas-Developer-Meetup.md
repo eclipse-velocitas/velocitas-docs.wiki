@@ -1,6 +1,6 @@
 # Eclipse Velocitas Developer Meetup
 
-**Date:** 2023/05/17
+**Date:** 2023/06/14
 
 **Time:** 13:00 CET
 
