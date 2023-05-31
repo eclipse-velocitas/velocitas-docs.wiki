@@ -1,6 +1,6 @@
 # Eclipse Velocitas Developer Meetup
 
-**Date:** 2023/05/17
+**Date:** 2023/05/31
 
 **Time:** 13:00 CET
 
@@ -42,7 +42,6 @@
    * Vehicle Emulator - in progress
       * some comments in the PR available
 1. Q&A: Feature Requests / Feedback / Bug Reports, 25 mins
-   * ..
 
 Please feel free to share your ideas or concerns via our online chat on
 * [Gitter](https://gitter.im/eclipse-velocitas/) or 
