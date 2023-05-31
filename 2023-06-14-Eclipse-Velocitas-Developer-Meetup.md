@@ -18,7 +18,7 @@
    * ..
 1. What's next?
    * ...
-1. Q&A: Feature Requests / Feedback / Bug Reports, 25 mins
+1. Q&A: Feature Requests / Feedback / Bug Reports
    * ..
 
 Please feel free to share your ideas or concerns via our online chat on
