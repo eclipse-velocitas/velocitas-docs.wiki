@@ -41,7 +41,7 @@
    * Documentation will be adapted according the changes - in progress
    * Vehicle Emulator - in progress
       * some comments in the PR available
-1. Q&A: Feature Requests / Feedback / Bug Reports, 25 mins
+1. Q&A: Feature Requests / Feedback / Bug Reports
 
 Please feel free to share your ideas or concerns via our online chat on
 * [Gitter](https://gitter.im/eclipse-velocitas/) or 
