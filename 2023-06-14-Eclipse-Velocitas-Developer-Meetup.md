@@ -15,9 +15,11 @@
 1. General: Introduction to the meeting, agenda ..., 5 mins
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
-   * ..
-1. What's next?
-   * ...
+   * Updates to Vehicle Mock Service concept
+   * Reworked documentation
+   * Investigated Kanto as container runtime
+1. What's up?
+   * Discussion about Vehicle Services - do we need them at all?
 1. Q&A: Feature Requests / Feedback / Bug Reports
    * ..
 
