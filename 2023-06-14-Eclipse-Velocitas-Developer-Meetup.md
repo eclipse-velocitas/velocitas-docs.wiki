@@ -7,8 +7,14 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
-* ...
-* ...
+* Dominic
+* Kai Hudalla
+* Holger
+* Mladen
+* Sven
+* Marko
+* Markus
+* Luigi Menale (Luxoft)
 
 
 ## Agenda / Meeting Minutes
