@@ -27,6 +27,10 @@
    * Investigated Kanto as container runtime
 1. What's up?
    * Discussion about Vehicle Services - do we need them at all?
+     * Services are better for complicated solutions besides setting boolean values
+     * Databroker to monitor, but not for setting actuators
+     * Services can define semantics and connections between datapoints
+     * VSS started some activities in this direction but not finalized
 1. Q&A: Feature Requests / Feedback / Bug Reports
    * ..
 
