@@ -15,6 +15,7 @@
 * Marko
 * Markus
 * Luigi Menale (Luxoft)
+* Rafael
 
 
 ## Agenda / Meeting Minutes
