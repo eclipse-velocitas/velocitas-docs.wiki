@@ -7,7 +7,7 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
-* 
+* <to-be-filled>
 *
 
 
@@ -15,10 +15,11 @@
 1. General: Introduction to the meeting, agenda ..., 5 mins
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
-   * ..
+   * Mock Service in pull request review in [Kuksa.Val.Services](https://github.com/eclipse/kuksa.val.services/pull/78)
+   * Documentation update will be released by 2023-06-28
 1. What's up?
-   * Can we use GitHub projects for (roadmap) planning? Would be great, if we can show the community, what will come up.
-      * https://github.com/orgs/eclipse-velocitas/projects
+   * Public project/roadmap tracking in progress [here](https://github.com/orgs/eclipse-velocitas/projects)
+   * Possible integration of [Eclipse uProtocol](https://github.com/eclipse-uprotocol)
 1. Q&A: Feature Requests / Feedback / Bug Reports
    * ..
 
