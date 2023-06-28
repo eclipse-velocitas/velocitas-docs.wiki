@@ -33,7 +33,7 @@
 1. What's new?
    * Mock Service in pull request review in [Kuksa.Val.Services](https://github.com/eclipse/kuksa.val.services/pull/78)
       * major findings are fixed and will hopefully pass review soon
-   * Documentation update will released -> https://eclipse.dev/velocitas
+   * Documentation update will be released -> https://eclipse.dev/velocitas
       * Documentation is up-to-date and released -> great teamwork!
 1. What's up?
    * Public project/roadmap tracking in progress [here](https://github.com/orgs/eclipse-velocitas/projects)
