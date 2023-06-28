@@ -16,7 +16,7 @@
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
    * Mock Service in pull request review in [Kuksa.Val.Services](https://github.com/eclipse/kuksa.val.services/pull/78)
-   * Documentation update will be released by 2023-06-28
+   * Documentation update will released -> https://eclipse.dev/velocitas
 1. What's up?
    * Public project/roadmap tracking in progress [here](https://github.com/orgs/eclipse-velocitas/projects)
    * Possible integration of [Eclipse uProtocol](https://github.com/eclipse-uprotocol)
