@@ -13,9 +13,12 @@
 1. General: Introduction to the meeting, agenda ..., 5 mins
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
-   * <to-be-filled>
+   * Kanto runtime integration (Mladen)
+   * Mock Service is integrated (Dennis)
+   * [Issue Template](https://github.com/eclipse-velocitas/velocitas-docs/issues) (Dennis)
 1. What's up?
-   * <to-be-filled>
+   * Holiday time
+   * [eTAS developer summit 2023-09-28](https://www.etas.com/en/company/etas-developer-summit-2023-on-september-28.php) (Holger)
 1. Q&A: Feature Requests / Feedback / Bug Reports
    * <to-be-filled>
 
