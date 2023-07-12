@@ -9,8 +9,8 @@
 ## Attendees
 * Dennis Meister
 * Holger Modler
-* Mladen
-* Marko
+* Mladen Milutonovic
+* Marko Gl
 * Antara
 * Badi Ennouri
 * Leo Lanctot [GM]
