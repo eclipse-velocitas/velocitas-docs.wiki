@@ -7,7 +7,15 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
-* <to-be-filled>
+* Dennis Meister
+* Holger Modler
+* Mladen
+* Marko
+* Antara
+* Badi Ennouri
+* Leo Lanctot [GM]
+* Motohiro Shibakawa
+* Venkata Rao V
 
 ## Agenda / Meeting Minutes
 1. General: Introduction to the meeting, agenda ..., 5 mins
