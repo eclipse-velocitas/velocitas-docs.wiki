@@ -10,12 +10,14 @@
 * Dennis Meister
 * Holger Modler
 * Mladen Milutonovic
-* Marko Gl
+* Marko Gloginja
 * Antara
 * Badi Ennouri
 * Leo Lanctot [GM]
 * Motohiro Shibakawa
 * Venkata Rao V
+* RRozenboimts
+* Gabriela Kreyßing
 
 ## Agenda / Meeting Minutes
 1. General: Introduction to the meeting, agenda ..., 5 mins
