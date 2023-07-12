@@ -22,7 +22,7 @@
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
    * Kanto runtime integration (Mladen)
-   * Mock Service is integrated (Dennis)
+   * Mock Service is integrated (Mladen)
    * [Issue Template](https://github.com/eclipse-velocitas/velocitas-docs/issues) (Dennis)
 1. What's up?
    * Holiday time
