@@ -10,3 +10,4 @@
 * [ELIV | Bonn | October 18th - 19th](https://www.vdiconference.com/eliv/)
    * Paper submission not accepted
 * [IT-Tage 2023 | Frankfurt | December 11th - 14th](https://www.ittage.informatik-aktuell.de/call-for-papers.html)
+   * Paper submission not accepted
