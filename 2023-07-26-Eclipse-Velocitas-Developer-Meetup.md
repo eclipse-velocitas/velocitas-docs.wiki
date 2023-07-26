@@ -27,7 +27,7 @@
 1. General: Introduction to the meeting, agenda ..., 5 mins
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
-   * no
+   * no news
 1. What's up?
    * [Issue on Eclipse Velocitas Chat](https://chat.eclipse.org/#/room/!HyDkhTtjucqyNPkAtG:matrix.eclipse.org/$nBFj8EovYheq456KA4J3nrfDHiwYr8tfbHo3tEfzkEw?via=matrix.eclipse.org&via=gitter.im) -> [Issue solved in Github](https://github.com/eclipse-velocitas/vehicle-app-python-template/issues/173)
    * How to keep an eye on the chat and what happens there? -> "Support of the week" was created and will be extended for the chat
