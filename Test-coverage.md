@@ -11,3 +11,39 @@
 ## Template
 
 # Devenv-Packages
+
+## devenv-runtimes
+
+
+File | Coverage | Lines | Branches |  
+-- | -- | -- | -- | --
+All files | 36% | 40% | 32% | ❌
+mock.py | 0% | 0% | 0% | ❌
+runtime-k3d/src/install_deps.py | 0% | 0% | 0% | ❌
+runtime-k3d/src/app_deployment/build_vehicleapp.py | 0% | 0% | 0% | ❌
+runtime-k3d/src/app_deployment/deploy_vehicleapp.py | 0% | 0% | 0% | ❌
+runtime-k3d/src/runtime/controlplane.py | 0% | 0% | 0% | ❌
+runtime-k3d/src/runtime/runtime-down.py | 0% | 0% | 0% | ❌
+runtime-k3d/src/runtime/runtime-up.py | 0% | 0% | 0% | ❌
+runtime-k3d/src/runtime/runtime.py | 0% | 0% | 0% | ❌
+runtime-k3d/src/runtime/deployment/gen_helm.py | 29% | 39% | 19% | ❌
+runtime-k3d/src/runtime/deployment/gen_podspec.py | 44% | 54% | 35% | ❌
+runtime-k3d/src/runtime/deployment/lib.py | 93% | 87% | 100% | ✅
+runtime-kanto/src/install_deps.py | 0% | 0% | 0% | ❌
+runtime-kanto/src/app_deployment/build_vehicleapp.py | 0% | 0% | 0% | ❌
+runtime-kanto/src/app_deployment/deploy_vehicleapp.py | 0% | 0% | 0% | ❌
+runtime-kanto/src/runtime/controlplane_kanto.py | 0% | 0% | 0% | ❌
+runtime-kanto/src/runtime/runtime_down.py | 0% | 0% | 0% | ❌
+runtime-kanto/src/runtime/runtime_kanto.py | 0% | 0% | 0% | ❌
+runtime-kanto/src/runtime/runtime_up.py | 0% | 0% | 0% | ❌
+runtime-local/src/install_deps.py | 0% | 0% | 0% | ❌
+runtime-local/src/local_lib.py | 22% | 22% | 0% | ❌
+runtime-local/src/run-dapr-sidecar.py | 0% | 0% | 0% | ❌
+runtime-local/src/run-vehicle-app.py | 0% | 0% | 0% | ❌
+runtime-local/src/run_service.py | 30% | 42% | 18% | ❌
+runtime-local/src/runtime-up.py | 0% | 0% | 0% | ❌
+velocitas_lib/src/velocitas_lib/__init__.py | 84% | 84% | 83% | ✅
+velocitas_lib/src/velocitas_lib/middleware.py | 91% | 83% | 100% | ✅
+velocitas_lib/src/velocitas_lib/services.py | 87% | 93% | 81% | ✅
+velocitas_lib/src/velocitas_lib/variables.py | 95% | 97% | 93% | ✅
+
