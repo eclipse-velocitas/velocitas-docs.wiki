@@ -6,9 +6,35 @@
 
 # C++
 
+Test coverage for C++ sdk and examples plus C++ template app is already measured in CI workflows.
+
 ## SDK
 
+### Unit Tests
+
+Package                      | Line Rate  | Branch Rate | Health 
+:----------------------------|-----------:|------------:|:------:
+examples.seat-adjuster.src   |       0%   |        0%   |  ❌
+examples.set-data-points.src |       0%   |        0%   |  ❌
+sdk.include.sdk              |      85%   |        2%   |  ✔
+sdk.include.sdk.grpc         |       3%   |        3%   |  ❌
+sdk.include.sdk.middleware   |      77%   |       52%   |  ✔
+sdk.include.sdk.vdb          |      25%   |       50%   |  ❌
+sdk.src.sdk                  |      54%   |       40%   |  ➖
+sdk.src.sdk.grpc             |      20%   |        8%   |  ❌
+sdk.src.sdk.middleware       |      73%   |       35%   |  ➖
+sdk.src.sdk.pubsub           |      18%   |        2%   |  ❌
+sdk.src.sdk.vdb              |     100%   |       67%   |  ✔
+**Summary**                  |    **45%** |     **24%** |  ❌
+
 ## Template
+
+### Unit Tests
+
+Package                      | Line Rate  | Branch Rate | Health 
+:----------------------------|-----------:|------------:|:------:
+app.src                      |       0%   |        0%   |  ❌
+**Summary**                  |     **0%** |      **0%** |  ❌
 
 # Devenv-Packages
 
