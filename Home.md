@@ -4,3 +4,5 @@ Welcome to the Eclipse Velocitas wiki!
 * [Conferences & Talks](https://github.com/eclipse-velocitas/velocitas-docs/wiki/Conferences-&-Talks)
 * Concepts
   * [Vehicle Mock Concept](https://github.com/eclipse-velocitas/velocitas-docs/blob/vehicle-mock-concept/content/en/docs/concepts/vehicle_mock/_index.md)
+
+* [Test Coverage](https://github.com/eclipse-velocitas/velocitas-docs/wiki/Test-coverage)
