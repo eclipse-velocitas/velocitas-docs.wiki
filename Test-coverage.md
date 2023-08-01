@@ -10,6 +10,12 @@ Test coverage for C++ sdk and examples plus C++ template app is already measured
 
 ## SDK
 
+### Integration Tests
+
+Missing:
+* Check that each example app is working in all supported runtime configurations
+
+
 ### Unit Tests
 
 Package                      | Line Rate  | Branch Rate | Health 
@@ -28,6 +34,12 @@ sdk.src.sdk.vdb              |     100%   |       67%   |  ✔
 **Summary**                  |    **45%** |     **24%** |  ❌
 
 ## Template
+
+### Integration Tests
+
+Missing:
+* Check that the template app can be started and is working in all supported runtime configurations
+* Check that each importable example app can be imported, can be started and is working in all supported runtime configurations
 
 ### Unit Tests
 
