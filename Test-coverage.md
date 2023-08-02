@@ -2,6 +2,98 @@
 
 ## SDK
 
+### Integration tests
+Missing:
+* Check that each example app is working in all supported runtime configurations
+
+### Unit tests
+<!DOCTYPE html><summary style="box-sizing: border-box; display: list-item; cursor: pointer; caret-color: rgb(31, 35, 40); color: rgb(31, 35, 40); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><details open="" style="box-sizing: border-box; display: block; margin-top: 0px; margin-bottom: 16px;"><summary style="box-sizing: border-box; display: list-item; cursor: pointer; caret-color: rgb(31, 35, 40); color: rgb(31, 35, 40); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;">Summary</span></summary>
+
+  |  
+-- | --
+Generated on: | 08/01/2023 - 04:50:02
+Parser: | Cobertura
+Assemblies: | 6
+Classes: | 27
+Files: | 27
+Line coverage: | 71.7% (1097 of 1528)
+Covered lines: | 1097
+Uncovered lines: | 431
+Coverable lines: | 1528
+Total lines: | 2906
+Branch coverage: | 53.1% (100 of 188)
+Covered branches: | 100
+Total branches: | 188
+Method coverage: | Feature is only available for sponsors
+Tag: | 298_5722708398
+
+
+<!DOCTYPE html><span style="display: contents;"><summary style="box-sizing: border-box; display: list-item; cursor: pointer;"><h3 style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--borderColor-muted, var(--color-border-muted));">Coverage</h3><details open="" style="box-sizing: border-box; display: block; margin-top: 0px; margin-bottom: 16px;"><summary style="box-sizing: border-box; display: list-item; cursor: pointer;">. - 75%</span></summary>
+
+Name | Line | Branch
+-- | -- | --
+. | 75% | 70.6%
+init.py |   |  
+base.py | 77.5% |  
+config.py | 82.6% | 60%
+model.py | 76.9% | 86.8%
+vehicle_app.py | 51.6% | 20%
+
+<!DOCTYPE html><summary style="box-sizing: border-box; display: list-item; cursor: pointer; caret-color: rgb(31, 35, 40); color: rgb(31, 35, 40); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span style="display: contents;">dapr - 53.8%</span></summary>
+
+Name | Line | Branch
+-- | -- | --
+dapr | 53.8% | 12.5%
+init.py |   |  
+_servicier.py | 35.9% | 0%
+client.py | 33.3% | 0%
+locator.py | 95.4% | 66.6%
+middleware.py | 82.3% |  
+pubsub.py | 69.2% |  
+server.py | 65.5% | 0%
+
+<!DOCTYPE html><summary style="box-sizing: border-box; display: list-item; cursor: pointer; caret-color: rgb(31, 35, 40); color: rgb(31, 35, 40); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span style="display: contents;">native - 70.7%</span></summary>
+
+Name | Line | Branch
+-- | -- | --
+native | 70.7% | 20%
+init.py |   |  
+locator.py | 88.8% | 100%
+middleware.py | 84.2% |  
+mqtt.py | 57.7% | 0%
+
+<!DOCTYPE html><summary style="box-sizing: border-box; display: list-item; cursor: pointer; caret-color: rgb(31, 35, 40); color: rgb(31, 35, 40); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span style="display: contents;">test - 87.9%</span></summary>
+
+Name | Line | Branch
+-- | -- | --
+test | 87.9% | 74%
+init.py |   |  
+databroker_testhelper.py | 81.8% |  
+inttesthelper.py | 97.3% | 86.8%
+mqtt_util.py | 66.6% | 43.7%
+
+<!DOCTYPE html><summary style="box-sizing: border-box; display: list-item; cursor: pointer; caret-color: rgb(31, 35, 40); color: rgb(31, 35, 40); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span style="display: contents;">util - 0%</span></summary>
+
+Name | Line | Branch
+-- | -- | --
+util | 0% | 0%
+init.py |   |  
+log.py | 0% | 0%
+
+<!DOCTYPE html><summary style="box-sizing: border-box; display: list-item; cursor: pointer; caret-color: rgb(31, 35, 40); color: rgb(31, 35, 40); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none;"><span style="display: contents;">vdb - 70.8%</span></summary>
+
+Name | Line | Branch
+-- | -- | --
+vdb | 70.8% | 43.3%
+init.py |   |  
+client.py | 81.9% | 83.3%
+reply.py | 63.3% | 25%
+subscriptions.py | 68.1% | 35%
+types.py | 100%
+
+<br class="Apple-interchange-newline">
+
+
 ## Template
 
 # C++
