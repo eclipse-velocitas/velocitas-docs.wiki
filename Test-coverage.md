@@ -149,7 +149,7 @@ app.src                      |       0%   |        0%   |  ❌
 Tested that runtime is started successfully and all containers (services + app) are running. 
 
 Missing:
-- test for correct podspec and helm-chart generation
+- test for correct podspec and helm-chart (indirect test via deployment) generation
 
 ### Unit Tests
 
