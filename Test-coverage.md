@@ -184,6 +184,31 @@ velocitas_lib/src/velocitas_lib/middleware.py | 91% | 83% | 100% | ✅
 velocitas_lib/src/velocitas_lib/services.py | 87% | 93% | 81% | ✅
 velocitas_lib/src/velocitas_lib/variables.py | 95% | 97% | 93% | ✅
 
+## devenv-devcontainer-setup 
+
+### Integration tests
+
+* Tests if Vehicle Model is generated
+* Tests if files are synced correctly
+
+#### Missing
+
+* tests for the real setup of the devcontainer
+
+### Unit Tests
+
+just for the Python files in vehicle-model-lifecycle
+
+File | Coverage | Lines | Branches |  
+-- | -- | -- | -- | --
+All files | 87% | 90% | 84% | ✅
+vehicle-model-lifecycle/src/download_vspec.py | 91% | 95% | 87% | ✅
+vehicle-model-lifecycle/src/generate_model.py | 62% | 64% | 60% | ❌
+
+#### Missing
+
+* unit tests for all shell-scripts
+
 # devcontainer-base-images
 ## No tests at all
 
