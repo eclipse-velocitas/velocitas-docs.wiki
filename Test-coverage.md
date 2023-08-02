@@ -212,3 +212,8 @@ vehicle-model-lifecycle/src/generate_model.py | 62% | 64% | 60% | ❌
 # devcontainer-base-images
 ## No tests at all
 
+# vehicle-model-generator
+Currently, no tests at all
+* Need to add unit tests
+* Test if model generator package is correct
+
