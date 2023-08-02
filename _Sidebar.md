@@ -1,2 +1,20 @@
-* [Developer Meetups](https://github.com/eclipse-velocitas/velocitas-docs/wiki/Developer-Meetup(s))
-* [Technical Concepts](https://github.com/eclipse-velocitas/velocitas-docs/wiki/Technical-Concepts)
+<details>
+  <summary>
+    <a href=https://github.com/eclipse-velocitas/velocitas-docs/wiki/Developer-Meetup(s)> Developer Meetups</a>
+  </summary>
+  <ul>
+    <li>Item 1</li>
+  </ul>
+</details>
+<details>
+  <summary>
+    <a href=https://github.com/eclipse-velocitas/velocitas-docs/wiki/Technical-Concepts>Technical Concepts</a>
+  </summary>
+  <ul>
+    <li>
+      <a href=https://github.com/eclipse-velocitas/velocitas-docs/blob/vehicle-mock-concept/content/en/docs/concepts/vehicle_mock/_index.m>
+      Vehicle Mock Concepts
+      </a>
+    </li>
+  </ul>
+</details>
