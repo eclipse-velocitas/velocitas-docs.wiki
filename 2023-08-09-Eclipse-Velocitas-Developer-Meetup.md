@@ -19,8 +19,3 @@
 1. Q&A: Feature Requests / Feedback / Bug Reports
    * <to-be-filled>
 
-Please feel free to share your ideas or concerns via our online chat on
-* [Gitter](https://gitter.im/eclipse-velocitas/) or 
-* [Eclipse Chat](https://chat.eclipse.org/#/room/#velocitas:matrix.eclipse.org)
-
-You can also find our Velocitas Documentation [HERE](https://websites.eclipseprojects.io/velocitas/).
