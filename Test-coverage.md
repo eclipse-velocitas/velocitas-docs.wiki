@@ -95,6 +95,13 @@ types.py | 100%
 
 
 ## Template
+### Missing
+There is a need for an automated test which would start provided environment and make sure that everything works in there.
+
+### Integration Tests
+In current setup, there is an integration test which tests integration between vapp and vdb.
+
+### Unit Tests
 
 # C++
 
