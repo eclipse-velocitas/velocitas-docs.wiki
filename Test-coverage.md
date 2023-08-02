@@ -52,8 +52,14 @@ app.src                      |       0%   |        0%   |  ❌
 
 ## devenv-runtimes
 
+### Integration Tests
 
+Tested that runtime is started successfully and all containers (services + app) are running. 
 
+Missing:
+- test for correct podspec and helm-chart generation
+
+### Unit Tests
 
 File | Coverage | Lines | Branches |  
 -- | -- | -- | -- | --
