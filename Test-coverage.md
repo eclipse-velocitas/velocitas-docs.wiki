@@ -236,7 +236,7 @@ Currently, no tests at all
 # CLI
 ## Integration Tests
 
-Just tests the local-runtime, but other components are tested in other repos.
+Tests general behaviour of the CLI, like starting programs, passing values, setting and getting envs. Looks quite good. Since CLI is used in other integration tests it is quite good tested.
 
 ##Unit Tests 
 
