@@ -234,6 +234,9 @@ Currently, no tests at all
 * Test if model generator package is correct
 
 # CLI
+## Integration Tests
+
+Just tests the local-runtime, but other components are tested in other repos.
 
 ##Unit Tests 
 
