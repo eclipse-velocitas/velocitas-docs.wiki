@@ -233,12 +233,35 @@ Currently, no tests at all
 * Need to add unit tests
 * Test if model generator package is correct
 
+# project-generator
+## Integration Tests
+Tested is project successfully generated with provided payload or not.
+
+## Unit tests
+<!DOCTYPE html>
+
+File | Coverage | Lines | Branches |  
+-- | -- | -- | -- | --
+All files | 86% | 92% | 79% | ✅
+src/code-converter.ts | 92% | 97% | 88% | ✅
+src/gitRequestHandler.ts | 52% | 78% | 26% | ✅
+src/project-generator-error.ts | 86% | 100% | 72% | ✅
+src/project-generator.ts | 92% | 84% | 100% | ✅
+src/pipeline/extract-classes.ts | 96% | 100% | 92% | ✅
+src/pipeline/extract-methods.ts | 86% | 95% | 77% | ✅
+src/pipeline/extract-variables.ts | 79% | 88% | 70% | ✅
+src/pipeline/pipeline-base.ts | 90% | 100% | 80% | ✅
+src/utils/helpers.ts | 96% | 97% | 94% | ✅
+
+
+
+
 # CLI
 ## Integration Tests
 
 Tests general behaviour of the CLI, like starting programs, passing values, setting and getting envs. Looks quite good. Since CLI is used in other integration tests it is quite good tested.
 
-##Unit Tests 
+## Unit Tests 
 
 File                    | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s                     
 ------------------------|---------|----------|---------|---------|---------------------------------------
