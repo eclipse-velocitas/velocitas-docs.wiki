@@ -235,7 +235,7 @@ Currently, no tests at all
 
 # project-generator
 ## Integration Tests
-Tested is project successfully generated with provided payload or not.
+Tests is project successfully generated with provided payload or not.
 
 ## Unit tests
 <!DOCTYPE html>
