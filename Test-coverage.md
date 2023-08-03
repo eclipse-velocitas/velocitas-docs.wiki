@@ -102,7 +102,7 @@ There is a need for an automated test which would start provided environment and
 In current setup, there is an integration test which tests integration between vapp and vdb.
 
 ### Unit Tests
-Provided unit tests needs to be improved, there are commented parts of the code relevant for testing, that needs to be reworked.
+Provided unit tests test vehicle app from the sdk, but not new app from the template, and it results in coverage of 0, therefore needs to be reworked.
 <!DOCTYPE html>
 
 Package | Line Rate | Health
