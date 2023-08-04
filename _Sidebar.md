@@ -12,7 +12,7 @@
   </summary>
   <ul>
     <li>
-      <a href=https://github.com/eclipse-velocitas/velocitas-docs/blob/vehicle-mock-concept/content/en/docs/concepts/vehicle_mock/_index.m>
+      <a href=https://github.com/eclipse-velocitas/velocitas-docs/blob/vehicle-mock-concept/content/en/docs/concepts/vehicle_mock/_index.md>
       Vehicle Mock Concepts
       </a>
     </li>
