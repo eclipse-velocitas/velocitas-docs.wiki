@@ -42,7 +42,9 @@ FLAGS
   -l, --language=<option>      (mandatory) Defines Project Language. Currently supported values: cpp, python.
   -s, --source=<url>           (optional) URL to a registry with package/service list. Must contain default value (tbd)
   -p, --package=<option>       (optional) Defines which packages must be installed. If not provided - all packages should be installed. 
-                               Multiple occurrences are possible.
+                               Multiple occurrences are possible. Based on this packages .velocitas.json will be generated.
+  --github-api-token=<token>   (optional) Required to get access for particular SDK (GitHub repo). If not provided GITHUB_API_TOKEN environmental variable will be taken. If both are empty - error will be generated.
+  --example=<string>           (optional) Specify an example, based on which user Vehicle Application will be generated.
    
 
 EXAMPLES
@@ -50,10 +52,12 @@ $ cd /home/user/
 $ velocitas create \
     --name=VApp \
     --language=python \
-    --package=runtimes \
+    --package=runtimes[@version] \
+    --package=devcontainer[@version] \
     --
 
 # Project Created.
+
 $ ls
 # VApp //folder with default content must be created.
 ```
