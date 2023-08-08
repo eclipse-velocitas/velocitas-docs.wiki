@@ -38,16 +38,20 @@ USAGE
   $ velocitas create [--name] [--language]
 
 FLAGS
-  --name=<string>          (mandatory) This value will define the Vehicle App name. The folder will be created with the same name.
-  --language=<option>      (mandatory) Define Project Language. Currently supported values: cpp, python.
-  --source=<url>           (optional) URL to a registry with package/service list. Must contain default value (tbd)
+  -n, --name=<string>          (mandatory) This value will define the Vehicle App name. The folder will be created with the same name.
+  -l, --language=<option>      (mandatory) Defines Project Language. Currently supported values: cpp, python.
+  -s, --source=<url>           (optional) URL to a registry with package/service list. Must contain default value (tbd)
+  -p, --package=<option>       (optional) Defines which packages must be installed. If not provided - all packages should be installed. 
+                               Multiple occurrences are possible.
    
 
 EXAMPLES
 $ cd /home/user/
 $ velocitas create \
     --name=VApp \
-    --language=python
+    --language=python \
+    --package=runtimes \
+    --
 
 # Project Created.
 $ ls
