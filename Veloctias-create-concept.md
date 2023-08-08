@@ -62,6 +62,24 @@ $ ls
 # VApp //folder with default content must be created.
 ```
 
+### Flowchart Diagram
+``` mermaid
+---
+ title: Velocitas `create`
+---
+flowchart TB
+    start[create] -->|parse params| params("--name=VApp
+    --language=python
+    --package=devcontainer-setup
+    --example=SeatAdjuster")
+    params --> name_condition{--name}
+    name_condition -->|No Value| error[fa:fa-exclamation-circle Error]
+    name_condition -->|VApp| name_action["Folder with name VApp is created in cwd"]
+    name_action --> lang_condition{--language}
+    lang_condition -->|No Value| error[fa:fa-exclamation-circle Error]
+    lang_condition -->|cpp or python| language_action["`Fetch _lang_-SDK`"] 
+```
+
 ## Config Mode
 ## Interactive Mode
 ## Default Mode
