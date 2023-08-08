@@ -35,7 +35,7 @@ To create a backbone project and automate template generation on GitHub command 
 Create a project based on a set of parameters.
 ```
 USAGE
-  $ velocitas create [--name] [--language]
+  $ velocitas create [FLAGS]
 
 FLAGS
   -n, --name=<string>          (mandatory) This value will define the Vehicle App name. The folder will be created with the same name.
