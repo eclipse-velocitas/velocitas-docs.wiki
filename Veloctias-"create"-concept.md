@@ -17,12 +17,17 @@ To create a backbone project and automate template generation on GitHub command 
 </details>
 
 # Requirements
-| # | Description |
-|:--:|:-----------|
+| # | Description | Remarks |
+|:-:|:-----------| :-------|
 | 1 | `velocitas create` command must be introduced |
 | 2 | Running `velocitas create` without parameters must guide through the project creation process (aka Interactive Mode), allowing the developer to add APIs and services at creation time which will reference the correct Velocitas CLI packages (either provided by Velocitas or by a 3rd party). |
 | 3 | In addition to an Interactive Mode, there must be a CLI mode where all of the arguments shall be passable as arguments. |
-| 4 | To simplify UX experience default create behavior may be introduced.|
+| 4 | To simplify UX-experience default create behavior may be introduced.|
+| 5 | Environmental per-conditions: |
+| 5.1 | `velocitas create` command must properly work on the DevContainer based on Ubuntu 20.04 and on default GitHub Runner based on Ubuntu 20.04|
+| 5.2 | `velocitas create` command should be available locally on Mac, Linux|
+| 5.3 | `velocitas create` command may be available locally on Windows (with and w/o corporate proxy)|
+
 
 # Creation modes
 ## Parameter Mode
