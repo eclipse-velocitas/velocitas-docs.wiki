@@ -46,8 +46,8 @@ FLAGS
 EXAMPLES
 $ cd /home/user/
 $ velocitas create \
-    --name VApp
-    --language python
+    --name=VApp \
+    --language=python
 
 # Project Created.
 $ ls
