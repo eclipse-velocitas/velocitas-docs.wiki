@@ -19,8 +19,8 @@
 * [2023-07-12](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2023-07-12-Eclipse-Velocitas-Developer-Meetup)
 * [2023-07-26](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2023-07-26-Eclipse-Velocitas-Developer-Meetup)
 * [2023-08-09](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2023-08-09-Eclipse-Velocitas-Developer-Meetup)
-* 2023-08-23
-* 2023-09-06
+* [2023-08-23](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2023-08-23-Eclipse-Velocitas-Developer-Meetup)
+* [2023-09-06](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2023-09-06-Eclipse-Velocitas-Developer-Meetup)
 * 2023-09-20
 * 2023-10-04
 * 2023-10-18
