@@ -17,7 +17,7 @@
       </a>
     </li>
     <li>
-      <a href=https://github.com/eclipse-velocitas/velocitas-docs/wiki/Velocitas-%60create%60--command-concept> Velocitas `create` command Concept</a>
+      <a href=https://github.com/eclipse-velocitas/velocitas-docs/wiki/Veloctias-create-concept> Velocitas `create` command Concept</a>
     </li>
   </ul>
 </details>
