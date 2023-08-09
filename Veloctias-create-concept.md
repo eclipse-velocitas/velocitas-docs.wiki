@@ -31,13 +31,13 @@ To create a backbone project and automate template generation on GitHub command 
 
 # Creation modes
 ## Parameter Mode
-### velocitas create [FLAGS...]
+### velocitas create [ARGS...]
 Create a project based on a set of parameters.
 ```
 USAGE
-  $ velocitas create [FLAGS]
+  $ velocitas create [ARGS...]
 
-FLAGS
+ARGS
   -n, --name=<string>          (mandatory) This value will define the Vehicle App name. The folder will be created with the same name.
   -l, --language=<option>      (mandatory) Defines Project Language. Currently supported values: cpp, python.
   -s, --source=<url>           (optional) URL to a registry with package/service list. Must contain default value (tbd)
