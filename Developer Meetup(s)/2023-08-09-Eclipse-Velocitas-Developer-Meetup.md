@@ -37,6 +37,6 @@
    * vehicle mock side
        * start with experimenting on the web UI
        * done by Lukas from Kuksa
-       * [see here:](https://github.com/eclipse/kuksa.val.services/pull/87) [and here:](https://github.com/eclipse/kuksa.val.services/pull/88) [and here:](https://github.com/eclipse/kuksa.val.services/pull/89) 
+       * see [here](https://github.com/eclipse/kuksa.val.services/pull/87) and [here](https://github.com/eclipse/kuksa.val.services/pull/88) and [here](https://github.com/eclipse/kuksa.val.services/pull/89) 
 1. Q&A: Feature Requests / Feedback / Bug Reports
    * <to-be-filled>
