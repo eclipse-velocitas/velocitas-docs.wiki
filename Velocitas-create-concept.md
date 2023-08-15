@@ -24,7 +24,7 @@ To create a backbone project and automate template generation on GitHub command 
 | 3 | In addition to an Interactive Mode, there must be a CLI mode where all of the arguments shall be passable as arguments. |
 | 4 | To simplify UX-experience default create behavior may be introduced.|
 | 5 | Environmental per-conditions: |
-| 5.1 | `velocitas create` command must properly work on the DevContainer based on Ubuntu 20.04 and on default GitHub Runner based on Ubuntu 20.04|
+| 5.1 | `velocitas create` command must properly work on the DevContainer based on Ubuntu 22.04 and on default GitHub Runner based on Ubuntu 22.04|
 | 5.2 | `velocitas create` command should be available locally on Mac, Linux|
 | 5.3 | `velocitas create` command may be available locally on Windows (with and w/o corporate proxy)|
 | 6 | Other repository changes |
@@ -38,15 +38,14 @@ To create a backbone project and automate template generation on GitHub command 
 Create a project based on a set of parameters.
 ```
 USAGE
-  $ velocitas create [ARGS...]
+  $ velocitas create [FLAGS...]
 
-ARGS
+FLAGS
   -n, --name=<string>          (mandatory) This value will define the Vehicle App name. The folder will be created with the same name. Name will be re-used in the manifest.
   -l, --language=<option>      (mandatory) Defines Project Language. Currently supported values: cpp, python.
   -s, --source=<url>           (optional) URL to a registry with package/service list. Must contain default value (tbd)
   -p, --package=<option>       (optional) Defines which packages must be installed. If not provided - all packages should be installed. 
                                Multiple occurrences are possible. Based on this packages .velocitas.json will be generated.
-  --github-api-token=<token>   (optional) Required to get access for particular SDK (GitHub repo). If not provided GITHUB_API_TOKEN environmental variable will be taken. If both are empty - error will be generated.
   --example=<string>           (optional) Specify an example, based on which user Vehicle Application will be generated.
    
 
@@ -68,48 +67,41 @@ $ ls
 ## Config Mode
 ```
 USAGE
-  $ velocitas create [ARGS...]
+  $ velocitas create [FLAGS...]
 
-ARGS
-  --config=create-config.ini
+FLAGS
+  --config=create-config.json
 ```
 
-### create-config.ini
-``` ini
-[base]
-
-; (mandatory) This value will define the Vehicle App name. 
-; The folder will be created with the same name. 
-; Name will be re-used in the manifest.
-name =
-
-; (mandatory) Defines Project Language. Currently supported values: 
-; cpp, python.
-language = 
-
-; (optional) URL to a registry with package/service list. 
-; Must contain default value (tbd)
-source =
-
-; (optional) Specify an example, based on which user Vehicle Application will be generated.   
-example = 
-
-[packages]
-
-; (optional) Defines which packages must be installed. 
-; If not provided - all packages should be installed. 
-; Multiple occurrences are possible. Based on this 
-; packages .velocitas.json will be generated.
-pkg1 =
-pkg2 =
-
-[github]
-
-; (optional) Required to get access for particular SDK (GitHub repo). 
-; If not provided GITHUB_API_TOKEN environmental variable will be taken. 
-; If both are empty - error will be generated.
-api-token = 
+### create-config.json
+``` jsonc
+{
+  // (mandatory) This value will define the Vehicle App name. 
+  // The folder will be created with the same name. 
+  // Name will be re-used in the manifest.
+  "name": "VApp",
+  // (mandatory) Defines Project Language. Currently supported values: 
+  // cpp, python.
+  "language": "python/sdk",
+  // (optional) URL to a registry with package/service list. 
+  // Must contain default value (tbd)
+  "source": "url",
+  // (optional) Specify an example, based on which user Vehicle Application will be generated. 
+  "example": "SeatAdjuster",
+  // (optional) Defines which packages must be installed. 
+  // If not provided - all packages should be installed. 
+  // Multiple occurrences are possible. Based on this 
+  // packages .velocitas.json will be generated.
+  "packages":
+    [
+       "devenv-devcontainer-setup@latest",
+       "devenv-github-templates@latest",
+       "devenv-github-workflows@latest",
+       "devenv-runtimes@latest"
+    ]
+}
 ```
+
 !!! Only one mode can be selected either Config or Parameter one.
 
 ## Interactive Mode
