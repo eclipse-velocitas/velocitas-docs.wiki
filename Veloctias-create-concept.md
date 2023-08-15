@@ -151,6 +151,6 @@ GithubAPITokenValue (pasted, entered)
 ```
 
 ## Default Mode
-see #config-mode
+see [#config-mode](https://github.com/eclipse-velocitas/velocitas-docs/wiki/Veloctias-create-concept#config-mode)
 
 
