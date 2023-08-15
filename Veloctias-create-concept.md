@@ -27,6 +27,9 @@ To create a backbone project and automate template generation on GitHub command 
 | 5.1 | `velocitas create` command must properly work on the DevContainer based on Ubuntu 20.04 and on default GitHub Runner based on Ubuntu 20.04|
 | 5.2 | `velocitas create` command should be available locally on Mac, Linux|
 | 5.3 | `velocitas create` command may be available locally on Windows (with and w/o corporate proxy)|
+| 6 | Other repository changes |
+| 6.1 | Content of `example` folder inside vehicle-app-sdk-<lang>, where <lang> is python or cpp, must provide all necessary artifacts to build up output of `create` command |
+| 6.1.1 | `example` folder must contain `launch.json` to be reused in <vehicle-app> creation setup |
 
 
 # Creation modes
@@ -116,6 +119,36 @@ api-token =
 
 ## Interactive Mode
 If `velocitas create` is invoked without any parameters, the Interactive Mode shall play a role.
+
+```
+$ velocitas create
+... Creating a new Velocitas project!
+> 1. What is the name of your project?
+MyVehicleApp
+
+> 2. Which programming language would you like to use for your project?
+[x] Python
+[ ] C++
+
+## If GITHUB_API_TOKEN is not found in environmental variables...
+
+> 3. Please paste your GITHUB_API_TOKEN to be able to fetch additional data.
+GithubAPITokenValue (pasted, entered)
+
+## Fetch possible packages.
+> 4. Which package would you like to use? (multiple selections are possible)
+[x] devenv-devcontainer-setup@latest
+[x] devenv-github-templates@latest
+[x] devenv-github-workflows@latest
+[x] devenv-runtimes@latest
+
+> 5. Which example would you like to use? (only a single selection is possible)
+[x] SeatAdjuster
+[ ] DogMode
+[ ] WiperApp
+
+... Project created!
+```
 
 ## Default Mode
 see #config-mode
