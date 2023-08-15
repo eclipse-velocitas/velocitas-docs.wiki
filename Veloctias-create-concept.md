@@ -65,11 +65,6 @@ $ ls
 # VApp //folder with default content must be created.
 ```
 
-### Internal flow of creation
-``` drawio
-
-```
-
 ## Config Mode
 ```
 USAGE
