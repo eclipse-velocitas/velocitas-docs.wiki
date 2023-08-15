@@ -35,7 +35,7 @@ To create a backbone project and automate template generation on GitHub command 
 
 # Creation modes
 ## Parameter Mode
-### velocitas create [ARGS...]
+### velocitas create [FLAGS...]
 Create a project based on a set of parameters.
 ```
 USAGE
