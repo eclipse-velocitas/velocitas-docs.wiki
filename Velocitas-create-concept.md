@@ -105,8 +105,8 @@ FLAGS
 
 !!! Only one mode can be selected either Config or Parameter one.
 
-## Interactive Mode
-If `velocitas create` is invoked without any parameters, the Interactive Mode shall play a role.
+## Interactive Mode (Default Mode)
+If `velocitas create` is invoked without any parameters, the Interactive Mode must be used.
 
 ```
 $ velocitas create
@@ -137,8 +137,4 @@ GithubAPITokenValue (pasted, entered)
 
 ... Project created!
 ```
-
-## Default Mode
-see [#config-mode](https://github.com/eclipse-velocitas/velocitas-docs/wiki/Veloctias-create-concept#config-mode)
-
 
