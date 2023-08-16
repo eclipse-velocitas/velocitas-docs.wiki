@@ -15,6 +15,7 @@
 1. What's new?
    * `velocitas create` concept (Serhii)
 1. What's up?
+   * increase test coverage
    * new AppManifest structure will be implemented
 1. Q&A: Feature Requests / Feedback / Bug Reports
    * <to-be-filled>
