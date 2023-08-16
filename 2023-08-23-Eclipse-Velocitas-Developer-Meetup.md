@@ -13,8 +13,8 @@
 1. General: Introduction to the meeting, agenda ..., 5 mins
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
-   * <to-be-filled>
+   * `velocitas create` concept (Serhii)
 1. What's up?
-   * <to-be-filled>
+   * new AppManifest structure will be implemented
 1. Q&A: Feature Requests / Feedback / Bug Reports
    * <to-be-filled>
