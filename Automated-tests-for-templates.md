@@ -1,4 +1,4 @@
-# Automated tests for templates
+# Investigation results
 
 During investigation, it was shown that is possible to test devcontainer build in the CI workflow using [Devcontainers CI action](https://github.com/devcontainers/ci). 
 > Problem with docker-in-docker does not exist anymore. 
