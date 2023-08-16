@@ -16,3 +16,5 @@ Proposed structure for automated tests is:
         ├── requirements_test.(sh/py)
         └── import_examples_test.(sh/py)
 ```
+
+An example, how to start particular runtime in a devcontainer inside CI workflow, see [CI workflow run](https://github.com/eclipse-velocitas/vehicle-app-python-template/actions/runs/5878312558/job/15940123609)
