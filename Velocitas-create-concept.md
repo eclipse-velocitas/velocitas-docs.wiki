@@ -26,7 +26,7 @@ To create a backbone project and automate template generation on GitHub, the com
 | 5 | Environmental per-conditions: |
 | 5.1 | `velocitas create` command must properly work on the DevContainer based on Ubuntu 22.04 and on default GitHub Runner based on Ubuntu 22.04|
 | 5.2 | `velocitas create` command should be available locally on Mac, Linux, Windows|
-| 5.3 | `velocitas create` command may be available locally on Mac, Linux, Windows (with and w/o corporate proxy)|
+| 5.3 | `velocitas create` command may be available locally on Mac, Linux, Windows (with corporate proxy)|
 | 5.4 | `GITHUB_API_TOKEN` must be provided by a user as environmental variable |
 | 6 | Other repository changes |
 | 6.1 | Content of particular `example` folder inside vehicle-app-sdk-*lang*, where *lang* is python or cpp, must provide all necessary artifacts to build up output of `create` command |
