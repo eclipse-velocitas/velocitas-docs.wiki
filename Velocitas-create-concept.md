@@ -22,14 +22,17 @@ To create a backbone project and automate template generation on GitHub, the com
 | 1 | `velocitas create` command must be introduced |
 | 2 | Running `velocitas create` without parameters must guide through the project creation process (aka Interactive Mode), allowing the developer to add APIs and services at creation time which will reference the correct Velocitas CLI packages (either provided by Velocitas or by a 3rd party). |
 | 3 | In addition to an Interactive Mode, there must be a CLI mode where all of the arguments shall be passable as arguments. |
-| 4 | To simplify UX-experience default create behavior may be introduced.|
+| 4 | To simplify UX-experience default create behavior may be introduced. |
 | 5 | Environmental per-conditions: |
 | 5.1 | `velocitas create` command must properly work on the DevContainer based on Ubuntu 22.04 and on default GitHub Runner based on Ubuntu 22.04|
-| 5.2 | `velocitas create` command should be available locally on Mac, Linux, Windows|
+| 5.2 | `velocitas create` command should be available locally on Mac, Linux, Windows |
 | 5.3 | `velocitas create` command may be available locally on Mac, Linux, Windows (with corporate proxy)|
-| 5.4 | `GITHUB_API_TOKEN` must be provided by a user as environmental variable |
+| 5.4 | `GITHUB_API_TOKEN` must be provided by a user as an environmental variable |
 | 6 | Other repository changes |
-| 6.1 | Content of particular `example` folder inside vehicle-app-sdk-*lang*, where *lang* is python or cpp, must provide all necessary artifacts to build up output of `create` command |
+| 6.1 | Files* to be copied by the create command must originate from the respective language's SDK repository |
+| 6.2 | Content of particular `example` folder inside vehicle-app-sdk-<lang>, where <lang> is python or cpp, must be independent and runnable as-is |
+
+* Files - shall be defined in an implementation phase.
 
 
 
