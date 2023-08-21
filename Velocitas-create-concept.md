@@ -142,3 +142,5 @@ GithubAPITokenValue (pasted, entered)
 ... Project created!
 ```
 
+Actual interactive prompts may vary depending on particular context and content.
+
