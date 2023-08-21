@@ -144,3 +144,10 @@ GithubAPITokenValue (pasted, entered)
 
 Actual interactive prompts may vary depending on particular context and content.
 
+## Command Output
+The output of performing `velocitas create` command shall be created folder with the name taken from `--name` and the next content:
+![image](https://github.com/eclipse-velocitas/velocitas-docs/assets/97447206/5df15cb6-250d-42de-8e27-0f32242a4a2a)
+
+
+
+
