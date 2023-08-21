@@ -48,7 +48,7 @@ USAGE
 FLAGS
   -n, --name=<string>          (mandatory) This value will define the Vehicle App name. The folder will be created with the same name. Name will be re-used in the manifest.
   -l, --language=<option>      (mandatory) Defines Project Language. Currently supported values: cpp, python.
-  -s, --source=<url>           (optional) URL to a registry with package/service list. Must contain default value (tbd)
+  -t, --template               (optional) Default value `false`. Enable content required to generate a template.
   -p, --package=<option>       (optional) Defines which packages must be installed. If not provided - all packages should be installed. 
                                Multiple occurrences are possible. Based on this packages .velocitas.json will be generated.
   --example=<string>           (optional) Specify an example, based on which user Vehicle Application will be generated.
@@ -61,7 +61,7 @@ $ velocitas create \
     --language=python \
     --package=runtimes[@version] \
     --package=devcontainer[@version] \
-    --
+    --...
 
 # Project Created.
 
@@ -88,9 +88,8 @@ FLAGS
   // (mandatory) Defines Project Language. Currently supported values: 
   // cpp, python.
   "language": "python/sdk",
-  // (optional) URL to a registry with package/service list. 
-  // Must contain default value (tbd)
-  "source": "url",
+  // (optional) Default value `false`. Enable content required to generate a template.
+  "template": "false",
   // (optional) Specify an example, based on which user Vehicle Application will be generated. 
   "example": "SeatAdjuster",
   // (optional) Defines which packages must be installed. 
@@ -114,6 +113,9 @@ If `velocitas create` is invoked without any parameters, the Interactive Mode mu
 
 ```
 $ velocitas create
+
+## If GITHUB_API_TOKEN is not found in environmental variables... Raise error!
+
 ... Creating a new Velocitas project!
 > 1. What is the name of your project?
 MyVehicleApp
@@ -122,19 +124,14 @@ MyVehicleApp
 [x] Python
 [ ] C++
 
-## If GITHUB_API_TOKEN is not found in environmental variables...
-
-> 3. Please paste your GITHUB_API_TOKEN to be able to fetch additional data.
-GithubAPITokenValue (pasted, entered)
-
-## Fetch possible packages.
-> 4. Which package would you like to use? (multiple selections are possible)
+## Fetch possible packages. Enabled all by default.
+> 3. Which package would you like to use? (multiple selections are possible)
 [x] devenv-devcontainer-setup@latest
 [x] devenv-github-templates@latest
 [x] devenv-github-workflows@latest
 [x] devenv-runtimes@latest
 
-> 5. Which example would you like to use? (only a single selection is possible)
+> 4. Which example would you like to use? (only a single selection is possible)
 [x] SeatAdjuster
 [ ] DogMode
 [ ] WiperApp
@@ -146,7 +143,7 @@ Actual interactive prompts may vary depending on particular context and content.
 
 # Other consideration
 
-## Command Output (exampe for python)
+## Command Output (example for python)
 The output of performing `velocitas create` command shall be created folder with the name taken from `--name` and the next content:
 
 ![image](https://github.com/eclipse-velocitas/velocitas-docs/assets/97447206/2ca67e73-8bd0-4d52-a733-17be9a59ca02)
