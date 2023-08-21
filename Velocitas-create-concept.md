@@ -30,7 +30,7 @@ To create a backbone project and automate template generation on GitHub, the com
 | 5.4 | `GITHUB_API_TOKEN` must be provided by a user as an environmental variable |
 | 6 | Other repository changes |
 | 6.1 | Files* to be copied by the create command must originate from the respective language's SDK repository |
-| 6.2 | Content of particular `example` folder inside vehicle-app-sdk-<lang>, where <lang> is python or cpp, must be independent and runnable as-is |
+| 6.2 | Content of particular `example` folder inside vehicle-app-sdk-**lang**, where **lang** is python or cpp, must be independent and runnable as-is |
 
 * Files - shall be defined in an implementation phase.
 
