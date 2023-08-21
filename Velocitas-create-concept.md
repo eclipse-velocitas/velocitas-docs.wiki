@@ -146,10 +146,11 @@ Actual interactive prompts may vary depending on particular context and content.
 
 # Other consideration
 
-## Command Output
+## Command Output (exampe for python)
 The output of performing `velocitas create` command shall be created folder with the name taken from `--name` and the next content:
 
-![image](https://github.com/eclipse-velocitas/velocitas-docs/assets/97447206/0cf616f0-019d-4606-aa96-ef3ed8966c0e)
+![image](https://github.com/eclipse-velocitas/velocitas-docs/assets/97447206/2ca67e73-8bd0-4d52-a733-17be9a59ca02)
+
 
 
 
