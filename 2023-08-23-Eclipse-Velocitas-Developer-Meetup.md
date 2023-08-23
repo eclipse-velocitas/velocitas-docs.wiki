@@ -18,4 +18,4 @@ Bjoern Hornburg, Dennis Meister, Dominic Sudy, Gabriela Kreyssing, Holger Modler
    * increase test coverage
    * new AppManifest structure will be implemented
 1. Q&A: Feature Requests / Feedback / Bug Reports
-   * <to-be-filled>
+   * No further questions or discussion needs mentioned
