@@ -143,6 +143,8 @@ Actual interactive prompts may vary depending on particular context and content.
 
 # Other consideration
 
+In this section collected different implementation ideas to be considered by implementers.
+
 ## Command Output (example for python)
 The output of performing `velocitas create` command shall be created folder with the name taken from `--name` and the next content:
 
