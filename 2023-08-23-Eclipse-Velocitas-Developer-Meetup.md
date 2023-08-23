@@ -7,7 +7,7 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
-   * <to-be-filled>
+Bjoern Hornburg, Dennis Meister, Dominic Sudy, Gabriela Kreyssing, Holger Modler, Ivan Kirchev, Klaus D., Markus Petke, Serhii Korchynskyi, Vasil
 
 ## Agenda / Meeting Minutes
 1. General: Introduction to the meeting, agenda ..., 5 mins
