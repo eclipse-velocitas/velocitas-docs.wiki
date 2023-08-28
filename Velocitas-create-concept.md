@@ -1,6 +1,6 @@
 # Motivation
 
-To create a backbone project and automate template generation on GitHub, the command `velocitas create` is going to be introduced.
+To create a project skeleton and automate template generation on GitHub, the command `velocitas create` is going to be introduced.
 
 
 <details>
