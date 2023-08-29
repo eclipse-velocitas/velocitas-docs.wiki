@@ -176,5 +176,5 @@ examples/
 
 ## Flow Chart
 
-![Flow](./assets/velocitas_create_flow.drawio.png)
+![Flow](/images/create_flow.png)
 
