@@ -174,5 +174,7 @@ examples/
 \* Task Provider: https://code.visualstudio.com/api/extension-guides/task-provider
 
 
+## Flow Chart
 
+![Flow](./assets/velocitas_create_flow.drawio.png)
 
