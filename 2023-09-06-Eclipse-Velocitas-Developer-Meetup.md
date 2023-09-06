@@ -7,7 +7,7 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
-   * <to-be-filled>
+Sven Jeroschewski, Sanya Tripathi, Mladen Milutinovic, Mike Haller, Marko Gloginja, Johannes Kristan, Markus Petke, Bjoern Hornburg
 
 ## Agenda / Meeting Minutes
 1. General: Introduction to the meeting, agenda ..., 5 mins
@@ -26,4 +26,8 @@
      * ["Managing your vehicle software with Eclipse Kanto and Eclipse Leda"](https://www.eclipsecon.org/2023/sessions/managing-your-vehicle-software-eclipse-kanto-and-eclipse-leda) by Kristiyan Gostev and Vasil Ivanov
    * Join the [Eclipse SDV Hackathon Challenge at Accenture Munich | **November 28-30**](https://www.eventbrite.com/e/eclipse-sdv-hackathon-challenge-tickets-679248198647?aff=oddtdtcreator)
 1. Q&A: Feature Requests / Feedback / Bug Reports
-   * Question about pre-commit actions
+   * Question/issues about pre-commit actions:
+     * Pre-commit action always re-adds license header to user modified files (in user projects instantiated from one of our templates):
+       * If it contains still our Velocitas license, then it would re-add the wrong license.
+       * If it is already changed by user to their own license, this might lead to replacement in one of the Velocitas maintained files, where the original header should stay.
+     * black linter reformats code in a way, flake8 linter doesn't like
