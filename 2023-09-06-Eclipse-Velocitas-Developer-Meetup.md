@@ -1,8 +1,8 @@
 # Eclipse Velocitas Developer Meetup
 
-**Date:** 2023/09/06
+**Date:** 2023-09-06
 
-**Time:** 13:00 CET
+**Time:** 13:00 CEST
 
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
