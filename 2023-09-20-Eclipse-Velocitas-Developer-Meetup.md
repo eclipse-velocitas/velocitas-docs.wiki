@@ -12,12 +12,12 @@
 ## Agenda / Meeting Minutes
 1. General: Introduction to the meeting, agenda ..., 5 mins
 1. General: Are there other agenda points?, 2 mins
-   * 
+   * ...
 1. What's new?
-   * Velocitas create command (demo)
-   * Re-Integration of gRPC service usage
+   * Velocitas create command (demo), 10 mins
+   * Re-Integration of gRPC service usage, 10 mins
 1. What's up?
-   * 
+   * ...
 1. Upcoming autumn events (again):
    * Join the [ETAS Developer Summit 2023 | **September 28**](https://www.etas.com/en/company/etas-developer-summit-2023-on-september-28.php)
    * Join SDV at [EclipseCon 2023 in Ludwigsburg, Germany | **October 16-19**](https://www.eclipsecon.org/2023):
