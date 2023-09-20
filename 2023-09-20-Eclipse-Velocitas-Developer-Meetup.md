@@ -29,6 +29,8 @@
       * direct service invocation in the past - before VSS, now VSS - KUKSA databroker is used
       * VSC will be used in the future, and will be implemented in Velocitas
       * AppManifest changed a bit for gRPC service support, gRPC interface is also supported
+      * adding services is now easier
+      * rolled out on the main line
 1. What's up?
    * on the way to finish the create command -> create Velocitas project, language selection will be done during creation
    * Improvement of test coverage ongoing
@@ -41,3 +43,5 @@
    * Join the [Eclipse SDV Hackathon Challenge at Accenture Munich | **November 28-30**](https://www.eventbrite.com/e/eclipse-sdv-hackathon-challenge-tickets-679248198647?aff=oddtdtcreator)
 1. Q&A: Feature Requests / Feedback / Bug Reports
    * Question/issues about pre-commit actions:
+      * [VSC](https://github.com/COVESA/vehicle_service_catalog) -> vehicle service catalogue, COVESA foundation, a standardization group
+      * [VSS](https://github.com/COVESA/vehicle_signal_specification) -> vehicle signal specification, also a COVESA foundation, but a separate project
