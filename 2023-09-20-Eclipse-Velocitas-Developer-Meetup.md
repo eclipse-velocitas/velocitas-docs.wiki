@@ -14,7 +14,7 @@
 1. General: Are there other agenda points?, 2 mins
    * ...
 1. What's new?
-   * Velocitas create command (demo), 10 mins
+   * ~~Velocitas create command (demo), 10 mins~~ - sorry, not yet finished
    * Re-Integration of gRPC service usage, 10 mins
 1. What's up?
    * ...
