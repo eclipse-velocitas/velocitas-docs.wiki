@@ -7,7 +7,15 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
-
+* Bjoern (Product Owner Velocitas ETAS)
+* Aric (E2E Team ETAS Shanghai)
+* Dennis (ETAS - Velocitas Developer - mainly CLI, but not limited to CLI ;-) )
+* Dominic (ETAS - Velocitas Developer - focussing on architecture)
+* Markus (ETAS - Velocitas Developer - supports in every Velocitas area)
+* Mladen (ETAS - located in Belgrad - Velocitas Developer - supports in every Velocitas area)
+* Motohiro Shibakawa (Denso Germany in Munich - digging into SDV development environment) 
+* Andy - (Bosch Engineering GmbH - doing a bit of marketing and community management)
+* Marko - (ETAS - located in Belgrad - Velocitas Developer - supports in every Velocitas area)
 
 ## Agenda / Meeting Minutes
 1. General: Introduction to the meeting, agenda ..., 5 mins
@@ -16,6 +24,9 @@
 1. What's new?
    * ~~Velocitas create command (demo), 10 mins~~ - sorry, not yet finished
    * Re-Integration of gRPC service usage, 10 mins
+      * direct service invocation in the past - before VSS, now VSS - KUKSA databroker is used
+      * VSC will be used in the future, and will be implemented in Velocitas
+      * AppManifest changed a bit for gRPC service support, gRPC interface is also supported
 1. What's up?
    * ...
 1. Upcoming autumn events (again):
