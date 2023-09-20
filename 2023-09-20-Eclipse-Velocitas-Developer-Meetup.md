@@ -16,6 +16,7 @@
 * Motohiro Shibakawa (Denso Germany in Munich - digging into SDV development environment) 
 * Andy - (Bosch Engineering GmbH - doing a bit of marketing and community management)
 * Marko - (ETAS - located in Belgrad - Velocitas Developer - supports in every Velocitas area)
+* Mark Hu (Aptiv)
 
 ## Agenda / Meeting Minutes
 1. General: Introduction to the meeting, agenda ..., 5 mins
@@ -23,12 +24,14 @@
    * ...
 1. What's new?
    * ~~Velocitas create command (demo), 10 mins~~ - sorry, not yet finished
+      * shifted to next meeting
    * Re-Integration of gRPC service usage, 10 mins
       * direct service invocation in the past - before VSS, now VSS - KUKSA databroker is used
       * VSC will be used in the future, and will be implemented in Velocitas
       * AppManifest changed a bit for gRPC service support, gRPC interface is also supported
 1. What's up?
-   * ...
+   * on the way to finish the create command -> create Velocitas project, language selection will be done during creation
+   * Improvement of test coverage ongoing
 1. Upcoming autumn events (again):
    * Join the [ETAS Developer Summit 2023 | **September 28**](https://www.etas.com/en/company/etas-developer-summit-2023-on-september-28.php)
    * Join SDV at [EclipseCon 2023 in Ludwigsburg, Germany | **October 16-19**](https://www.eclipsecon.org/2023):
