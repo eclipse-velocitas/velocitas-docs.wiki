@@ -7,15 +7,22 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
+* Mladen
+* Erik
+* Dennis
+* Lukas
+* Gabriela
+* Johannes
+* Dominic
+* Venkata Rao V
+* Andy
 
 ## Agenda / Meeting Minutes
 1. General: Introduction to the meeting, agenda ..., 5 mins
 1. General: Are there other agenda points?, 2 mins
-   * ...
 1. What's new?
-   * Velocitas create command (demo), 10 mins
+   * Velocitas create command (demo), 10 mins -> shift to next meeting
 1. What's up?
-   * ...
 1. Upcoming autumn events (again):
    * Join SDV at [EclipseCon 2023 in Ludwigsburg, Germany | **October 16-19**](https://www.eclipsecon.org/2023):
      * ["Building your own vehicle application with Eclipse SDV"](https://www.eclipsecon.org/2023/sessions/building-your-own-vehicle-application-eclipse-sdv) by Sven Jeroschewski
