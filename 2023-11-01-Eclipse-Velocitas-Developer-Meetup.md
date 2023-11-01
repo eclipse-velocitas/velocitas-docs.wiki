@@ -2,7 +2,7 @@
 
 **Date:** 2023-11-01
 
-**Time:** 13:00 CEST
+**Time:** 13:00 CET
 
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
