@@ -7,7 +7,7 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
-Dennis Meister, Aric, Steven Hartley, Mladen, Pratik Ganer, Dominic Sudy, Marko, Badi Ennouri
+Dennis Meister, Aric, Steven Hartley, Mladen, Pratik Ganer, Dominic Sudy, Marko, Badi Ennouri, Bjoern Hornburg
 
 ## Agenda / Meeting Minutes
 1. General: Introduction to the meeting, agenda ..., 5 mins
