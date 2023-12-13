@@ -7,6 +7,14 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
+* Bjoern
+* Dennis
+* Aric
+* Mladen
+* Andy
+* Kishore Bhadra Reddy
+* Badi Ennouri
+* Sri Palacharla (GM)
 
 
 ## Agenda / Meeting Minutes
@@ -16,6 +24,8 @@
    * Nothing new (current focus is on CES)
 1. What's up?
    * Working on uProtocol CLI package
+       * work in progress, more focus on the topic after CES
+       * dev environment for uProtocol, but not fully integrated due to different transport protocols
 1. Upcoming events:
    * X-mas, therefore **next meetup** will take place **on January 10th 2024**!
    * CES 2024, Jan. 9-12
