@@ -13,9 +13,9 @@
 1. General: Introduction to the meeting, agenda ..., 5 mins
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
-   * 
+   * Nothing new (current focus is on CES)
 1. What's up?
-   *
+   * Working on uProtocol CLI package
 1. Upcoming events:
    * 
 1. Q&A: Feature Requests / Feedback / Bug Reports
