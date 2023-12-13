@@ -17,5 +17,7 @@
 1. What's up?
    * Working on uProtocol CLI package
 1. Upcoming events:
-   * 
+   * X-mas, therefore **next meetup** will take place **on January 10th 2024**!
+   * CES 2024, Jan. 9-12
 1. Q&A: Feature Requests / Feedback / Bug Reports
+   *
