@@ -14,7 +14,8 @@
 1. What's new?
    * H A P P Y  N E W  Y E A R !!
 1. What's up?
-   * CES?
+   * CES: ETAS shows demonstrator for Velocitas-based apps generated via AI
+   * Working on uProtocol integration
 1. Upcoming events:
    * SDV Community Day, March 19th - 21st, at AVL in Graz
 1. Q&A: Feature Requests / Feedback / Bug Reports
