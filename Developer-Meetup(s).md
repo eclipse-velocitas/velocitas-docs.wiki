@@ -6,11 +6,12 @@
 
 ### Rough schedule and Meeting Notes
 
+* 2024-01-24
 * [2024-01-10](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2024-01-10-Eclipse-Velocitas-Developer-Meetup)
-* ~~2023-12-27~~ Will be skipped due to X-mas holidays
 
 <details><summary>Meetup(s) 2023 (Click to expand)</summary>
 
+* ~~2023-12-27~~ Skipped due to X-mas holidays
 * [2023-12-13](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2023-12-13-Eclipse-Velocitas-Developer-Meetup)
 * [2023-11-29](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2023-11-29-Eclipse-Velocitas-Developer-Meetup)
 * [2023-11-15](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2023-11-15-Eclipse-Velocitas-Developer-Meetup)
