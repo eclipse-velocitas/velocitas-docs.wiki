@@ -17,6 +17,6 @@
    * Working on uProtocol integration
    * Working on bug fixes and small improvements
 1. Upcoming events:
-   * SDV Community Day, March 19th - 21st, at AVL in Graz
+   * [SDV Community Day, March 19th - 20th, at AVL in Graz](https://gitlab.eclipse.org/eclipse-wg/sdv-wg/sdv-community-days/2024-q1-communitydays-avl/-/blob/main/agenda.md)
 1. Q&A: Feature Requests / Feedback / Bug Reports
    *
