@@ -13,9 +13,11 @@
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
 1. What's up?
-   * Updates on repo structure for uProtocol integration
-      * [link to the repo](https://github.com/eclipse-velocitas/pkg-velocitas-uprotocol)
-      * [link to the PR](https://github.com/eclipse-velocitas/pkg-velocitas-uprotocol/pull/1)
-   * Updates on [PR51](https://github.com/eclipse-velocitas/vehicle-model-generator/pull/51) - model generator PR for VSS support
+   * fixed issue with Paho MQTT from last call
+   * uProtocol integration
+      * final steps -> we can show something next time
+   * Currently working on C++ 
+      * implemented authentication for MQTT clients (see [PR](https://github.com/eclipse-velocitas/vehicle-app-cpp-sdk/pull/77))
+      * working on arm build (cross compilation)
 1. Upcoming events:
    * [SDV Community Day, March 19th - 20th, at AVL in Graz](https://gitlab.eclipse.org/eclipse-wg/sdv-wg/sdv-community-days/2024-q1-communitydays-avl/-/blob/main/agenda.md)
