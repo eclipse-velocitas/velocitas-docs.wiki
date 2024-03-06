@@ -13,7 +13,7 @@
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
 1. What's up?
-   * fixed issue with Paho MQTT from last call
+   * fixed issue with Paho MQTT from last call (see [PR](https://github.com/eclipse-velocitas/vehicle-app-python-sdk/pull/119))
    * uProtocol integration
       * final steps -> we can show something next time
    * Currently working on C++ 
