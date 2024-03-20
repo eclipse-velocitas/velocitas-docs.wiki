@@ -7,6 +7,12 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
+* Bjoern
+* Dennis
+* Markus
+* Lukas
+* Gabriela
+* Andy
 
 ## Agenda / Meeting Minutes
 1. General: Introduction to the meeting, agenda ..., 5 mins
