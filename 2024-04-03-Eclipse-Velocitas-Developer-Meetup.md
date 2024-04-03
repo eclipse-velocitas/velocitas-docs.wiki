@@ -8,7 +8,7 @@
 **Link: https://eclipse.zoom.us/j/87246137907?pwd=RmREVUVPYytMV255dXJpZXAxY0FxUT09**
 
 ## Attendees
-
+Sven Jeroschewski, Gabriela Kreyßing, Dennis Meister, Dominic Sudy, Markus Petke, Björn Hornburg
 
 ## Agenda / Meeting Minutes
 1. General: Introduction to the meeting, agenda ..., 5 mins
@@ -20,8 +20,7 @@
      * Documentation update is on the way
    * Arm container can be built with C++ template.
 1. What's up?
-   * Currently working on removal of Dapr and K3D
-      * setting native middleware as default
+
 1. Upcoming events:
    * [Open Code Experience, October 22nd - 24th in Mainz](https://www.opencode-x.org/event/778b82cc-6834-48a4-a58e-f883c5a7b8c9/summary) with 
       * [own Automotive Track -> Open Code for Automotive, same time, same location](https://www.opencode-x.org/event/778b82cc-6834-48a4-a58e-f883c5a7b8c9/websitePage:d99cc86b-2392-44fe-a893-2902195e5f2f)
