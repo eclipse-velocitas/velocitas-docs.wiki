@@ -14,6 +14,10 @@
 1. General: Introduction to the meeting, agenda ..., 5 mins
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
+   * Support of Dapr middleware and K3D runtime removed
+     * "Native" middleware is default now
+     * Kanto runtime can be used instead of K3D
+     * Documentation update is on the way
    * Arm container can be built with C++ template.
 1. What's up?
    * Currently working on removal of Dapr and K3D
