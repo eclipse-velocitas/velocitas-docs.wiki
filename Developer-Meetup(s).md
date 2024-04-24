@@ -10,7 +10,7 @@
 * 2024-06-11
 * 2024-05-29
 * 2024-05-15
-* 2024-05-01
+* 2024-05-01 -> no meeting due to public holiday in Germany
 * [2024-04-17](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2024-04-17-Eclipse-Velocitas-Developer-Meetup)
 * [2024-04-03](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2024-04-03-Eclipse-Velocitas-Developer-Meetup)
 * [2024-03-20](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2024-03-20-Eclipse-Velocitas-Developer-Meetup)
