@@ -13,7 +13,7 @@
 1. General: Introduction to the meeting, agenda ..., 5 mins
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
-   * Velocitas YouTube Channel under clarification
+   * Velocitas YouTube Channel still under clarification
 1. What's up?
    * Kuksa and Velocitas activities are merged right now to care about both projects in one team. Merging the two meeting are under investigation.
    * VSS4 support in Velocitas in final stage
