@@ -14,7 +14,9 @@
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
    * [Velocitas YouTube Channel is available](https://www.youtube.com/@EclipseVelocitas-rt3zi)
+   * Support added for implementing gRPC-based services in C++ (done) and Python (ongoing)
 1. What's up?
+   * Talk about how to implement uServices with Velocitas
    * Kuksa and Velocitas activities are merged right now to care about both projects in one team. Merging the two meeting are under investigation.
 1. Upcoming events:
    * [Open Community Experience, October 22nd - 24th in Mainz](https://www.ocxconf.org/event/2024/summary) with 
