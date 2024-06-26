@@ -6,8 +6,15 @@
 
 ### Rough schedule and Meeting Notes
 
+* 2024-09-26
+* 2024-09-12
+* 2024-08-29
+* 2024-08-15
+* 2024-08-01
+* 2024-07-18
+* [2024-07-04](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2024-07-04-Eclipse-Velocitas-Developer-Meetup)
 * [2024-06-20](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2024-06-20-Eclipse-Velocitas-Developer-Meetup)
-* [2024-06-11](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2024-06-11-Eclipse-Velocitas-Developer-Meetup)
+* [2024-06-12](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2024-06-11-Eclipse-Velocitas-Developer-Meetup)
 * [2024-05-29](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2024-05-29-Eclipse-Velocitas-Developer-Meetup)
 * [2024-05-15](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2024-05-15-Eclipse-Velocitas-Developer-Meetup)
 * 2024-05-01 -> no meeting due to public holiday in Germany
