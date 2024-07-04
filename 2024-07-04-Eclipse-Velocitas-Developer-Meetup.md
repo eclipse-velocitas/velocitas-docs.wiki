@@ -13,6 +13,7 @@
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
    * Support added for implementing gRPC-based services in C++ (done) and Python (ongoing)
+   * Discussion about uProtocol support
 1. What's up?
    
 1. Upcoming events:
