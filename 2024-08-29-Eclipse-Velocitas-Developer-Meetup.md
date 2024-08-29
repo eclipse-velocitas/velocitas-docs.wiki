@@ -12,9 +12,11 @@
 1. General: Introduction to the meeting, agenda ..., 5 mins
 1. General: Are there other agenda points?, 2 mins
 1. What's new?
-   * Demo of gRPC-based services in C++ and Python
+   * Demo of gRPC-based services in C++ and Python in one of the next meetings
+      * some troubles in the python part
 1. What's up?
    * Hack Coaches for SDV Hackathon in November wanted!
+   * [Eclipse Automotive API Framework](https://projects.eclipse.org/proposals/eclipse-automotive-api-framework) could be relevant for Kuksa and Velocitas
 1. Upcoming events:
    * [Open Community Experience, October 22nd - 24th in Mainz](https://www.ocxconf.org/event/2024/summary) with 
       * [own Automotive Track -> Open Community for Automotive, same time, same location](https://www.ocxconf.org/event/2024/websitePage:d99cc86b-2392-44fe-a893-2902195e5f2f)
