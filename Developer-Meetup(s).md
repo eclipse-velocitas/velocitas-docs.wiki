@@ -1,10 +1,18 @@
-## The Eclipse Velocitas developer meetup happens bi-weekly on ~~Wednesdays~~ **Thursdays**
+## The Eclipse Velocitas developer meetup happens bi-weekly on **Thursdays**
 
 **Time**: 13:00 CEST (end of March till end of October) / CET (else)
 
 **new Link**: https://eclipse.zoom.us/j/87644929505?pwd=cTRpYklVaS9xYjlhMXRtbS9IN0FCQT09
 
 ### Rough schedule and Meeting Notes
+
+* 2025-03-27
+* 2025-03-13
+* 2025-02-27
+* 2025-02-13
+* [2025-01-30](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2025-01-30-Eclipse-Velocitas-Developer-Meetup)
+
+<details><summary>Meetup(s) 2024 (Click to expand)</summary>
 
 * 2024-12-19
 * 2024-12-05
@@ -33,6 +41,7 @@
 * [2024-01-24](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2024-01-24-Eclipse-Velocitas-Developer-Meetup)
 * [2024-01-10](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2024-01-10-Eclipse-Velocitas-Developer-Meetup)
 
+</details>
 
 <details><summary>Meetup(s) 2023 (Click to expand)</summary>
 
