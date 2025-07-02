@@ -6,6 +6,8 @@
 
 ### Rough schedule and Meeting Notes
 
+* [2025-07-03](https://github.com/eclipse-velocitas/velocitas-docs/wiki/2025-07-03-Eclipse-Velocitas-Developer-Meetup)
+* 
 * 2025-03-27
 * 2025-03-13
 * 2025-02-27
